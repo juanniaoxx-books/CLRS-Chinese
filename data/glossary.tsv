@@ -1,0 +1,1424 @@
+en	zh	note	chapter
+AA-tree	AA 树		13
+abelian group	阿贝尔群		D
+absent child	缺失孩子		D
+absolutely convergent series	绝对收敛级数		A
+absorption laws for sets	集合的吸收律		D
+abstract problem	抽象问题		D
+abuse of asymptotic notation	滥用渐近记号		3
+acceptable pair of integers	可接受整数对		D
+acceptance	接受		D
+accepting state	接受状态		D
+accounting method	记账方法		16
+Ackermann’s function	阿克曼函数		D
+activity-selection problem	活动选择问题		15
+acyclic graph	无环图		14
+add instruction	加法指令		D
+addition	加法		1
+additive group modulo n	模 n 加法群		D
+addressing, open	开放寻址		D
+ADD-SUBARRAY	ADD-SUBARRAY		D
+adjacency-list representation	邻接表表示		20
+adjacency-matrix representation	邻接矩阵表示		20
+adjacency relation (!)	邻接关系		D
+adjacent vertices	相邻顶点		15
+Advanced Encryption Standard (AES)	高级加密标准 (AES)		D
+adversary	对手		7
+AES	AES		4
+aggregate analysis	聚合分析		14
+Akra-Bazzi recurrence	Akra-Bazzi 递归式		4
+algorithm	算法		1
+algorithmic recurrence	算法递归式		4
+ALLOCATE-NODE	ALLOCATE-NODE		18
+all-pairs shortest paths	全源最短路径		23
+alphabet	字母表		8
+alternating path	交替路径		25
+amortized analysis	摊还分析		1
+amortized cost	摊还代价		13
+amortized progress	摊还进展		D
+analysis of algorithms	算法分析		2
+ancestor	祖先		12
+AND function (^)	AND 函数 (^)		D
+AND gate	AND 门		D
+and, in pseudocode	and（伪代码中）		D
+antiparallel edges	反平行边		24
+antisymmetric relation	反对称关系		D
+approximation	近似		1
+approximation algorithm	近似算法		1
+approximation error	近似误差		D
+approximation ratio	近似比		D
+approximation scheme	近似方案		D
+APPROX-MIN-WEIGHT-VC	APPROX-MIN-WEIGHT-VC		D
+APPROX-SUBSET-SUM	APPROX-SUBSET-SUM		D
+APPROX-TSP-TOUR	APPROX-TSP-TOUR		D
+APPROX-VERTEX-COVER	APPROX-VERTEX-COVER		D
+arbitrage	套汇		22
+arc	弧		1
+argument of a function	函数的自变量		D
+arithmetic instructions	算术指令		D
+arithmetic, modular	模算术		D
+arithmetic series	算术级数		7
+arm in a disk drive	磁盘驱动器中的磁头臂		D
+array	数组		1
+articulation point	关节点		20
+assignment	赋值		2
+assignment problem	分配问题		19
+associative laws for sets	集合的结合律		D
+associative operation	结合运算		D
+asymptotically larger	渐近更大		3
+asymptotically nonnegative	渐近非负		3
+asymptotically positive	渐近正		3
+asymptotically smaller	渐近更小		3
+asymptotically tight bound	渐近紧确界		3
+asymptotic lower bound	渐近下界		3
+asymptotic notation	渐近记号		3
+asymptotic running time	渐近运行时间		3
+asymptotic upper bound	渐近上界		3
+attribute	属性		2
+augmented primal linear program	增广原始线性规划		D
+augmenting data structures	扩充数据结构		17
+augmenting path	增广路径		24
+authentication	认证		11
+automaton	自动机		25
+auxiliary hash function	辅助散列函数		11
+average-case running time	平均情况运行时间		2
+AVL tree	AVL 树		13
+back edge	后向边		20
+back substitution	回代		D
+balanced search tree	平衡搜索树		9
+balls and bins	球与箱		5
+base-a pseudoprime	以 a 为基的伪素数		D
+base case	基本情况		2
+base, in DNA	DNA 中的碱基		D
+basis function	基函数		D
+Bayes’s theorem	贝叶斯定理		C
+BELLMAN-FORD	BELLMAN-FORD		22
+Bellman-Ford algorithm	Bellman-Ford 算法		22
+Bernoulli trial	伯努利试验		5
+best-case running time	最好情况运行时间		2
+BFS	BFS		20
+BIASED-RANDOM	BIASED-RANDOM		5
+biconnected component	双连通分量		20
+big-oh notation (O)	大 O 记号 (O)		D
+big-omega notation (Y)	大 Ω 记号 (Ω)		D
+bijective function	双射函数		B
+binary character code	二进制字符编码		15
+binary counter	二进制计数器		16
+binary entropy function	二元熵函数		D
+binary gcd algorithm	二进制 gcd 算法		D
+binary heap	二叉堆		6
+binary logarithm (lg)	二进制对数 (lg)		D
+binary relation	二元关系		B
+binary search	二分查找		2
+binary search tree	二叉搜索树		9
+binary-search-tree property	二叉搜索树性质		12
+binary tree	二叉树		4
+binomial distribution	二项分布		5
+binomial expansion	二项展开式		C
+binomial theorem	二项式定理		12
+bin packing	装箱问题		D
+bipartite graph	二分图		19
+bipartite matching	二分图匹配		19
+birthday paradox	生日悖论		5
+bisection of a tree	树的二分		D
+bitonic euclidean traveling-salesperson	双调欧几里得旅行商		14
+bitonic sequence	双调序列		22
+bitonic tour	双调巡回		14
+bit operation	位操作		D
+bit-reversal permutation	位反转排列		D
+bit vector	位向量		11
+black-height	黑高		13
+black vertex	黑顶点		D
+block	块		1
+blocking pair	阻塞对		25
+block representation of matrices	矩阵的分块表示		D
+block structure in pseudocode	伪代码中的块结构		D
+body	循环体		1
+Boole’s inequality	布尔不等式		5
+boolean combinational circuit	布尔组合电路		D
+boolean combinational element	布尔组合元件		D
+boolean connective	布尔联结词		D
+boolean data type	布尔数据类型		D
+boolean formula	布尔公式		25
+boolean function	布尔函数		C
+boolean operators	布尔运算符		2
+Bor˚ uvka’s algorithm	Borůvka 算法		D
+bottleneck spanning tree	瓶颈生成树		21
+bottleneck traveling-salesperson problem	瓶颈旅行商问题		D
+bottoming out	触底		D
+bottom of a stack	栈底		D
+BOTTOM-UP-CUT-ROD	BOTTOM-UP-CUT-ROD		14
+bottom-up method, for dynamic programming	动态规划的自底向上方法		D
+bound	界		1
+bounding a summation	求和式的界		D
+box, nesting	盒子嵌套		D
+branch instructions	分支指令		D
+bridge	桥		20
+B-tree	B 树		9
+B-TREE-CREATE	B-TREE-CREATE		18
+B-TREE-DELETE	B-TREE-DELETE		18
+B-TREE-SEARCH	B-TREE-SEARCH		18
+B-TREE-SPLIT-CHILD	B-TREE-SPLIT-CHILD		18
+B-TREE-SPLIT-ROOT	B-TREE-SPLIT-ROOT		18
+BUBBLESORT	BUBBLESORT		2
+bucket	桶		5
+bucket sort	桶排序		5
+BUCKET-SORT	BUCKET-SORT		8
+BUILD-MAX-HEAP	BUILD-MAX-HEAP		6
+BUILD-MAX-HEAP 0	BUILD-MAX-HEAP′		6
+BUILD-MIN-HEAP	BUILD-MIN-HEAP		6
+Burrows-Wheeler transform (BWT)	Burrows-Wheeler 变换 (BWT)		D
+BWT (Burrows-Wheeler transform)	BWT（Burrows-Wheeler 变换）		D
+by, in pseudocode	伪代码中的 by		D
+cache	缓存		2
+cache block	缓存块		11
+cache hit	缓存命中		15
+cache line	缓存行		D
+cache miss	缓存未命中		15
+cache obliviousness	缓存无关性		D
+caching	缓存技术		15
+call	调用		1
+cancellation lemma	消去引理		D
+capacity	容量		15
+capacity constraint	容量约束		24
+cardinality of a set (j j)	集合的基数		D
+Carmichael number	Carmichael 数		D
+Cartesian sum	笛卡儿和		D
+Catalan numbers	Catalan 数		14
+CBC-MAC	CBC-MAC		11
+c-competitive	c 竞争		D
+ceiling function (d e)	向上取整函数		D
+ceiling instruction	向上取整指令		D
+center of a cluster	簇中心		D
+centralized scheduler	集中式调度器		D
+centroid of a cluster	簇的质心		D
+certain event	必然事件		C
+CHAINED-HASH-DELETE	CHAINED-HASH-DELETE		11
+CHAINED-HASH-SEARCH	CHAINED-HASH-SEARCH		11
+chaining	链接法		3
+changing variables, to solve a recurrence	求解递归式的换元法		D
+character code	字符代码		15
+character data type	字符数据类型		D
+chess-playing program	国际象棋程序		D
+child	孩子结点		4
+Chinese remainder theorem	中国剩余定理		D
+chirp transform	线性调频变换		D
+choose	选取		1
+chord	弦		17
+Cilk	Cilk		D
+ciphertext	密文		D
+circuit	电路		1
+CIRCUIT-SAT	CIRCUIT-SAT		D
+circular, doubly linked list with a sentinel	带哨兵的循环双向链表		10
+circular linked list	循环链表		D
+class	类		2
+clause	子句		2
+clean area	干净区域		8
+climate change	气候变化		D
+clique	团		D
+clique problem	团问题		D
+closed convex body	闭凸体		D
+closed interval (Œa; bc)	闭区间		D
+closed semiring	闭半环		23
+closest-point heuristic	最近点启发式		D
+closure	闭包		16
+cluster	簇		1
+clustering	聚类		1
+CNF (conjunctive normal form)	合取范式 (CNF)		D
+coarsening leaves of recursion	递归树叶子的粗化		D
+code	代码		1
+codeword	码字		15
+codomain	陪域		B
+cofactor	余子式		D
+coin changing	找零钱		15
+collection of sets	集合族		B
+collision	冲突		11
+collision-resistant hash function	抗冲突散列函数		D
+coloring	着色		13
+color, of a red-black-tree node	红黑树结点的颜色		D
+column-major order	列主序		8
+column rank	列秩		D
+columnsort	列排序		8
+column vector	列向量		D
+combination	组合		7
+combinational circuit	组合电路		D
+combinational element	组合元件		D
+combine step, in divide-and-conquer	分治中的合并步骤		D
+comment, in pseudocode (//)	注释（伪代码中的 //）		D
+commodity	商品		18
+common divisor	公约数		11
+common multiple	公倍数		D
+common subexpression	公共子表达式		D
+common subsequence	公共子序列		14
+commutative laws for sets	集合的交换律		D
+commutative operation	可交换运算		D
+compact list	紧凑链表		10
+COMPACT-LIST-SEARCH	COMPACT-LIST-SEARCH		D
+COMPACT-LIST-SEARCH 0	COMPACT-LIST-SEARCH′		D
+COMPARE-EXCHANGE	COMPARE-EXCHANGE		8
+compare-exchange operation	比较交换操作		8
+comparison sort	比较排序		5
+compatible activities	相容活动		15
+compatible matrices	相容矩阵		D
+competitive analysis	竞争分析		D
+competitive ratio	竞争比		13
+complement	补集		5
+complementary slackness	互补松弛性		D
+complete graph	完全图		25
+complete k-ary tree	完全 k 叉树		B
+completeness of a language	语言的完全性		D
+complete step	完整步骤		D
+completion time	完成时间		15
+COMPLETION-TIME-SCHEDULE	COMPLETION-TIME-SCHEDULE		D
+complexity class	复杂性类		D
+complexity measure	复杂性度量		D
+complex numbers	复数		4
+complex root of unity	单位复根		D
+component	分量		4
+component graph	分量图		20
+composite number	合数		D
+composition	复合		3
+compression	压缩		1
+compulsory miss	强制缺失		15
+computational depth	计算深度		D
+computational problem	计算问题		1
+computation dag	计算 DAG		D
+COMPUTE-LCP	COMPUTE-LCP		D
+COMPUTE-PREFIX-FUNCTION	COMPUTE-PREFIX-FUNCTION		D
+COMPUTE-SUFFIX-ARRAY	COMPUTE-SUFFIX-ARRAY		D
+COMPUTE-TRANSITION-FUNCTION	COMPUTE-TRANSITION-FUNCTION		D
+concatenation	连接		8
+concrete problem	具体问题		D
+conditional branch instruction	条件分支指令		D
+conditional independence	条件独立		D
+conditional probability	条件概率		5
+conjugate of the golden ratio ( y	黄金比的共轭		D
+conjugate transpose	共轭转置		D
+conjunctive normal form	合取范式		D
+connected component	连通分量		19
+CONNECTED-COMPONENTS	CONNECTED-COMPONENTS		19
+connected graph	连通图		21
+connective	联结词		D
+co-NP (complexity class)	co-NP（复杂性类）		D
+conquer step, in divide-and-conquer	分治中的解决步骤		D
+consistency	一致性		D
+constrained gradient descent	约束梯度下降		D
+constraint	约束		1
+constraint graph	约束图		22
+contain, in a path	包含（路径中）		D
+continuous master theorem	连续主定理		4
+continuous uniform probability distribution	连续均匀概率分布		C
+contraction	收缩		16
+contraction algorithm	收缩算法		24
+control instructions	控制指令		D
+convergence property	收敛性质		22
+convergent series	收敛级数		A
+converting binary to decimal	二进制转换为十进制		D
+convex body	凸体		D
+convex function	凸函数		D
+convex set	凸集		24
+convolution (˝)	卷积		D
+convolution theorem	卷积定理		D
+copy instruction	复制指令		D
+correctness of an algorithm	算法的正确性		D
+counter	计数器		1
+counting	计数		2
+counting sort	计数排序		5
+COUNTING-SORT	COUNTING-SORT		8
+coupon collector’s problem	赠券收集问题		5
+cover	覆盖		1
+credit	信用		1
+critical edge	关键边		24
+critical path	关键路径		22
+cross a cut	横跨割		24
+cross edge	交叉边		20
+cryptographic hash function	密码散列函数		11
+cryptosystem	密码体制		25
+cubic spline	三次样条		D
+currency exchange	货币兑换		22
+cut	割		1
+CUT-ROD	CUT-ROD		14
+cycle of a graph	图的回路		D
+cycle cover	回路覆盖		25
+cyclic group	循环群		D
+dag	有向无环图 (DAG)		20
+DAG-SHORTEST-PATHS	DAG-SHORTEST-PATHS		22
+data-movement instructions	数据移动指令		D
+data-parallel model	数据并行模型		D
+data science	数据科学		1
+data structure	数据结构		1
+data type	数据类型		2
+decision by an algorithm	算法的判定		D
+decision problem	判定问题		1
+decision tree	判定树		8
+decision variable	决策变量		D
+DECREASE-KEY	DECREASE-KEY		6
+decrementing	递减		6
+decryption	解密		D
+default vertex labeling	默认顶点标号		25
+degree	度		3
+degree-bound	次数界		D
+DELETE	DELETE		6
+DELETE-LARGER-HALF	DELETE-LARGER-HALF		16
+deletion	删除		10
+DeMorgan’s laws	德摩根定律		B
+dense graph	稠密图		21
+dense matrix	稠密矩阵		D
+density	密度		1
+dependence	相关性		1
+depth	深度		4
+depth-determination problem	深度确定问题		19
+deque	双端队列		10
+DEQUEUE	DEQUEUE		10
+derivative of a series	级数的导数		D
+descendant	后代		13
+destination vertex	终点顶点		22
+det	det（行列式）		1
+determinacy race	确定性竞争		D
+determinant	行列式		D
+deterministic algorithm	确定性算法		5
+DETERMINISTIC-SEARCH	DETERMINISTIC-SEARCH		5
+DFS	DFS		20
+DFS-VISIT	DFS-VISIT		20
+DFT	DFT		D
+diagonal matrix	对角矩阵		D
+diameter	直径		17
+dictionary	字典		9
+difference	差集		1
+difference constraints	差分约束		22
+differentiation of a series	级数的微分		D
+digital signature	数字签名		1
+digraph	有向图		B
+DIJKSTRA	DIJKSTRA		6
+Dijkstra’s algorithm	Dijkstra 算法		6
+DIRECT-ADDRESS-DELETE	DIRECT-ADDRESS-DELETE		11
+direct addressing	直接寻址		11
+DIRECT-ADDRESS-SEARCH	DIRECT-ADDRESS-SEARCH		11
+direct-address table	直接寻址表		11
+directed acyclic graph (dag)	有向无环图 (dag)		D
+directed equality subgraph	有向相等子图		25
+directed graph	有向图		14
+directed version of an undirected graph	无向图的有向版本		D
+dirty area	脏区		8
+discovered vertex	已发现顶点		20
+discovery time	发现时间		20
+discrete Fourier transform	离散傅里叶变换		1
+discrete logarithm	离散对数		D
+discrete logarithm theorem	离散对数定理		D
+discrete probability distribution	离散概率分布		C
+discrete random variable	离散随机变量		C
+disjoint-set data structure	不相交集合数据结构		19
+disjoint-set forest	不相交集合森林		16
+disjoint sets	不相交集合		10
+disjunctive normal form	析取范式		D
+disk drive	磁盘驱动器		18
+DISK-READ	DISK-READ		18
+DISK-WRITE	DISK-WRITE		18
+dissimilarity	相异性		D
+distance	距离		1
+distributed memory	分布式内存		D
+distribution	分布		3
+distributive laws for sets	集合的分配律		D
+divergent series	发散级数		D
+divide-and-conquer method	分治方法		2
+divide instruction	除法指令		D
+divides relation (j)	整除关系 (∣)		D
+divide step, in divide-and-conquer	分治中的分解步骤		D
+division method	除法		11
+division theorem	除法定理		D
+divisor	约数		3
+DNA	DNA		1
+DNF (disjunctive normal form)	DNF（析取范式）		D
+does-not-divide relation (−)	不整除关系 (∤)		D
+Dog River	狗河		D
+dolphins, allowing to vote	允许投票的海豚		D
+domain	定义域		1
+double hashing	双重散列		11
+doubly linked list	双向链表		10
+downto, in pseudocode	downto（伪代码中）		D
+driving function	驱动函数		4
+duality	对偶性		25
+dual linear program	对偶线性规划		D
+dummy key	哑键		14
+dynamic graph	动态图		16
+dynamic graph algorithm	动态图算法		D
+dynamic multiset	动态多重集		D
+dynamic order statistics	动态顺序统计		17
+dynamic-programming method	动态规划方法		14
+dynamic set	动态集合		9
+dynamic table	动态表		16
+dynamic tree	动态树		16
+e (base of the natural logarithm)	e（自然对数的底）		D
+edge	边		1
+edge connectivity	边连通度		16
+edge set	边集		19
+edit distance	编辑距离		14
+Edmonds-Karp algorithm	Edmonds-Karp 算法		24
+elementary event	基本事件		C
+elementary insertion	基本插入		16
+element of a set (2)	集合的元素 (∈)		D
+ellipsoid algorithm	椭球算法		D
+elliptic-curve factorization method	椭圆曲线因子分解法		D
+elseif, in pseudocode	elseif（伪代码中）		D
+else, in pseudocode	else（伪代码中）		D
+empty language (;)	空语言 (∅)		D
+empty set (;)	空集 (∅)		D
+empty set laws	空集律		B
+empty stack	空栈		10
+empty string (")	空串 (ε)		D
+empty tree	空树		12
+encoding of problem instances	问题实例的编码		D
+encryption	加密		11
+endpoint of an interval	区间的端点		D
+ENQUEUE	ENQUEUE		10
+entering a vertex	进入顶点		D
+entropy function	熵函数		C
+epoch	纪元		D
+equality	相等		2
+equality constraint	等式约束		22
+equality subgraph	相等子图		25
+equations and asymptotic notation	等式与渐近记号		D
+equivalence class	等价类		3
+equivalence, modular (D (mod n))	模等价（≡ (mod n)）		D
+equivalence relation	等价关系		B
+error bound	误差界		D
+error, in pseudocode	伪代码中的错误		D
+escape problem	逃生问题		24
+EUCLID	EUCLID		14
+Euclid’s algorithm	欧几里得算法		25
+euclidean norm (k k)	欧几里得范数（‖·‖）		D
+Euler’s constant	欧拉常数		D
+Euler’s phi function	欧拉 phi 函数		D
+Euler’s theorem	欧拉定理		D
+Euler tour	欧拉回路		20
+evaluation of a polynomial	多项式求值		D
+event	事件		2
+event-driven simulation	事件驱动模拟		D
+EXACT-SUBSET-SUM	EXACT-SUBSET-SUM		D
+example, in clustering	聚类中的例子		D
+exclusion and inclusion	容斥		D
+execute a subroutine	执行子程序		D
+expansion of a dynamic table	动态表的扩张		D
+expectation	期望		5
+expected competitive ratio	期望竞争比		D
+expected running time	期望运行时间		2
+expected value	期望值		5
+explored edge	已探索边		20
+exponential function	指数函数		1
+exponential search tree	指数搜索树		8
+exponentiation	求幂		2
+exponentiation instruction	求幂指令		D
+EXTENDED-BOTTOM-UP-CUT-ROD	EXTENDED-BOTTOM-UP-CUT-ROD		14
+EXTENDED-EUCLID	EXTENDED-EUCLID		D
+EXTEND-SHORTEST-PATHS	EXTEND-SHORTEST-PATHS		23
+external node	外部结点		B
+external path length	外部路径长度		8
+extracting the maximum key	取出最大关键字		D
+extracting the minimum key	取出最小关键字		D
+EXTRACT-MAX	EXTRACT-MAX		6
+EXTRACT-MIN	EXTRACT-MIN		6
+factor	因子		1
+factorial function (Š)	阶乘函数		D
+factorization	因式分解		D
+failure, in a Bernoulli trial	伯努利试验中的失败		D
+fair coin	公平硬币		5
+family of hash functions	散列函数族		11
+fan-out	扇出		D
+Farkas’s lemma	法卡斯引理		D
+FASTER-APSP	FASTER-APSP		23
+fast Fourier transform (FFT)	快速傅里叶变换（FFT）		25
+feasibility problem	可行性问题		22
+feasible linear program	可行线性规划		D
+feasible region	可行域		D
+feasible solution	可行解		22
+feasible vertex labeling	可行顶点标号		25
+feature vector	特征向量		D
+Fermat’s theorem	费马定理		D
+FFT	FFT		1
+FFTW	FFTW		D
+FIB	FIB		3
+Fibonacci heap	斐波那契堆		6
+Fibonacci numbers	斐波那契数		3
+FIFO	FIFO		10
+FIND-AUGMENTING-PATH	FIND-AUGMENTING-PATH		25
+FIND-DEPTH	FIND-DEPTH		19
+FIND-POM	FIND-POM		17
+FIND-SET	FIND-SET		16
+FIND-SPLIT-POINT	FIND-SPLIT-POINT		D
+FINITE-AUTOMATON-MATCHER	FINITE-AUTOMATON-MATCHER		D
+fixed-length code	定长编码		15
+flow	流		24
+flow conservation	流守恒		24
+flow network	流网络		24
+FLOYD-WARSHALL	FLOYD-WARSHALL		22
+FLOYD-WARSHALL 0	FLOYD-WARSHALL 0		23
+Floyd-Warshall algorithm	弗洛伊德-沃舍尔算法		23
+FORD-FULKERSON	FORD-FULKERSON		24
+Ford-Fulkerson method	福特-富尔克森方法		24
+FORD-FULKERSON-METHOD	FORD-FULKERSON-METHOD		24
+FORESEE	FORESEE		D
+forest	森林		16
+for, in pseudocode	伪代码中的 for		D
+fork-join parallelism	分叉-汇合并行		25
+fork-join scheduling	分叉-汇合调度		D
+formal power series	形式幂级数		D
+forward edge	前向边		20
+forward substitution	前向代入		D
+Fourier transform	傅里叶变换		1
+fractional knapsack problem	分数背包问题		15
+fractional matching	分数匹配		25
+free tree	自由树		B
+frequency count	频率计数		D
+frequency domain	频域		1
+full binary tree	满二叉树		8
+full node	满结点		18
+full rank	满秩		D
+full walk of a tree	树的完整游历		D
+fully parenthesized matrix-chain product	完全括号化的矩阵链乘积		D
+fully polynomial-time approximation scheme	完全多项式时间近似方案		D
+function	函数		1
+functional iteration	函数迭代		3
+fundamental theorem of linear programming	线性规划基本定理		D
+furthest-in-future	最远将来		15
+fusion tree	融合树		8
+fuzzy sorting	模糊排序		7
+Gabow’s scaling algorithm for single-source	单源问题的 Gabow 伸缩算法		22
+gadget	小部件		D
+GALE-SHAPLEY	GALE-SHAPLEY		25
+Gale-Shapley algorithm	盖尔-沙普利算法		25
+gap character	空隙字符		D
+gate	门		3
+Gaussian elimination	高斯消元法		25
+gcd	gcd		D
+GCD recursion theorem	GCD 递归定理		D
+general arithmetic series	一般算术级数		A
+generating function	生成函数		4
+generation of partitioned sets	划分集合的生成		D
+generator	生成元		5
+GENERIC-MST	GENERIC-MST		21
+geometric distribution	几何分布		9
+geometric series	几何级数		4
+global cut	全局割		24
+global minimizer	全局极小点		D
+global variable	全局变量		2
+gossiping	闲聊		D
+gradient descent	梯度下降		25
+GRADIENT-DESCENT	GRADIENT-DESCENT		D
+GRADIENT-DESCENT-CONSTRAINED	GRADIENT-DESCENT-CONSTRAINED		D
+gradient of a function	函数的梯度		D
+GRAFT	GRAFT		19
+grain size in a parallel algorithm	并行算法中的粒度		D
+graph	图		1
+GRAPH-ISOMORPHISM	GRAPH-ISOMORPHISM		D
+Gray code	格雷码		16
+gray vertex	灰色顶点		20
+greatest common divisor (gcd)	最大公约数（gcd）		D
+GREEDY-ACTIVITY-SELECTOR	GREEDY-ACTIVITY-SELECTOR		15
+GREEDY-BIPARTITE-MATCHING	GREEDY-BIPARTITE-MATCHING		25
+greedy-choice property	贪心选择性质		15
+greedy method	贪心法		15
+greedy scheduler	贪心调度器		D
+GREEDY-SET-COVER	GREEDY-SET-COVER		D
+grid	网格		14
+group	群		3
+growth step	增长步		25
+guessing the solution, in the substitution	代入法中的猜测解		D
+Habanero-Java	Habanero-Java		D
+half-open interval (Œa; b/ or .a; bc)	半开区间（[a, b) 或 (a, b]）		D
+Hall’s theorem	霍尔定理		25
+halting	停机		D
+halting problem	停机问题		D
+halving lemma	减半引理		D
+HAM-CYCLE	HAM-CYCLE		D
+hamiltonian cycle	哈密顿回路		25
+hamiltonian graph	哈密顿图		D
+hamiltonian path	哈密顿路径		D
+HAM-PATH	HAM-PATH		D
+handle	句柄		2
+handshaking lemma	握手引理		B
+harmonic number	调和数		11
+harmonic series	调和级数		5
+HASH-DELETE	HASH-DELETE		11
+hash function	散列函数		11
+hashing	散列		5
+HASH-SEARCH	HASH-SEARCH		11
+hash table	散列表		6
+hash value	散列值		11
+hat-check problem	帽子核对问题		5
+head	头		2
+heap	堆		5
+HEAP-DECREASE-KEY	HEAP-DECREASE-KEY		6
+HEAP-EXTRACT-MIN	HEAP-EXTRACT-MIN		6
+HEAP-MINIMUM	HEAP-MINIMUM		6
+heap property	堆性质		6
+heapsort	堆排序		5
+HEDGE	HEDGE		D
+height	高度		4
+height-balanced tree	高度平衡树		D
+helpful partitioning	有利划分		9
+Hermitian matrix	埃尔米特矩阵		D
+Hessian matrix	黑塞矩阵		D
+heuristic	启发式		4
+high endpoint of an interval	区间的高端点		D
+high side of a partition	划分的高侧		D
+HIRE-ASSISTANT	HIRE-ASSISTANT		5
+hiring problem	雇用问题		5
+hit	命中		1
+HOARE-PARTITION	HOARE-PARTITION		7
+HOPCROFT-KARP	HOPCROFT-KARP		25
+Hopcroft-Karp algorithm	霍普克罗夫特-卡普算法		25
+HORNER	HORNER		2
+Horner’s rule	霍纳法则		2
+HUFFMAN	HUFFMAN		15
+Huffman code	哈夫曼编码		15
+Human Genome Project	人类基因组计划		1
+HUNGARIAN	HUNGARIAN		25
+Hungarian algorithm	匈牙利算法		25
+hybrid cryptosystem	混合密码系统		D
+hyperedge	超边		B
+hypergraph	超图		B
+hypotheses	假设		25
+ideal parallel computer	理想并行计算机		D
+idempotency laws	幂等律		B
+identity	单位元		4
+identity matrix	单位矩阵		D
+identity permutation	恒等排列		5
+if, in pseudocode	伪代码中的 if		D
+image	像		1
+image compression	图像压缩		14
+incidence	关联		20
+incidence matrix	关联矩阵		20
+inclusion and exclusion	容斥		D
+incomplete step	不完全步		D
+increasing a key, in a max-heap	最大堆中关键字的增大		D
+INCREMENT	INCREMENT		2
+incremental design method	增量设计方法		D
+incrementing	递增		2
+in-degree	入度		20
+indentation in pseudocode	伪代码中的缩进		2
+independence	独立性		5
+independent family of hash functions	相互独立的散列函数族		D
+independent set	独立集		D
+independent uniform hash function	独立均匀散列函数		11
+independent uniform hashing	独立均匀散列		11
+independent uniform permutation hashing	独立均匀排列散列		11
+indexing into an array	数组索引		2
+indicator random variable	指示器随机变量		5
+induced subgraph	导出子图		D
+inequality, linear	线性不等式		D
+infeasible linear program	不可行线性规划		D
+infeasible solution	不可行解		D
+inference	推断		D
+initialization of a loop invariant	循环不变式的初始化		D
+injective function	单射函数		B
+inner product	内积		D
+inorder tree walk	中序遍历		12
+in-place permuting	原地排列		D
+in-place sorting	原地排序		D
+in play	参与运算		9
+input	输入		1
+input alphabet	输入字母表		D
+INSERT	INSERT		1
+insertion	插入		1
+insertion sort	插入排序		1
+instance	实例		1
+instructions of the RAM model	RAM 模型的指令		2
+integer data type	整数数据类型		D
+integer linear programming	整数线性规划		D
+integers (Z)	整数 (Z)		D
+integrality theorem	整性定理		24
+integral, to approximate summations	积分（用于近似求和）		D
+integration of a series	级数的积分		D
+interior-point methods	内点法		D
+intermediate vertex	中间顶点		14
+internal node	内部结点		4
+internal path length	内部路径长度		B
+interpolation by a cubic spline	三次样条插值		D
+interpolation by a polynomial	多项式插值		D
+intersection	交集		1
+interval	区间		1
+interval graph	区间图		15
+interval tree	区间树		17
+interval trichotomy	区间三分律		17
+intractability	难解性		D
+invalid shift	无效移位		D
+inventory planning	库存规划		14
+inverse	逆元		8
+inversion	逆序对		2
+inversion count	逆序对计数		D
+inverter	反相器		D
+invertible matrix	可逆矩阵		D
+invocation tree	调用树		D
+isolated vertex	孤立顶点		21
+isomorphic graphs	同构图		B
+iterated function	迭代函数		3
+iter function	iter 函数		19
+Java Fork-Join Framework	Java Fork-Join 框架		D
+Jensen’s inequality	詹森不等式		C
+JOHNSON	JOHNSON		4
+Johnson’s algorithm	约翰逊算法		23
+joining	合并		18
+joint probability density function	联合概率密度函数		C
+Josephus permutation	约瑟夫排列		17
+Karmarkar’s algorithm	卡马卡算法		D
+Karp’s minimum mean-weight cycle algorithm	卡普最小平均权重回路算法		22
+k-ary tree	k 叉树		B
+k-clustering	k 聚类		D
+k-CNF	k-CNF		D
+k-coloring	k 着色		B
+k-combination	k 组合		C
+k-conjunctive normal form	k 合取范式		D
+Keeling curve	基林曲线		D
+key	关键字		1
+keywords, in pseudocode	关键字（伪代码中）		D
+k-means problem	k 均值问题		D
+KMP algorithm	KMP 算法		D
+KMP-MATCHER	KMP-MATCHER		D
+knapsack problem	背包问题		15
+k-neighbor tree	k 近邻树		13
+knot, of a spline	样条结点		D
+Knuth-Morris-Pratt algorithm	克努特-莫里斯-普拉特算法		25
+k-permutation	k 排列		5
+Kraft inequality	克拉夫特不等式		B
+Kruskal’s algorithm	克鲁斯卡尔算法		21
+k-sorted	k 有序		8
+k-string	k 串		5
+k-subset	k 子集		B
+k-substring	k 子串		C
+kth power	k 次幂		D
+label	标号		8
+Lagrange’s formula	拉格朗日公式		D
+Lagrange’s theorem	拉格朗日定理		D
+Lam´ e’s theorem	拉梅定理		D
+language	语言		1
+lasers, sharks with	带激光的鲨鱼		D
+latency	延迟		11
+LCA	LCA		19
+lcm (least common multiple)	lcm（最小公倍数）		D
+LCP	LCP		D
+LCS	LCS		14
+LCS-LENGTH	LCS-LENGTH		14
+leading submatrix	前导子矩阵		D
+leaf	叶		2
+least common multiple	最小公倍数		D
+least frequently used (LFU)	最不经常使用 (LFU)		D
+least recently used (LRU)	最近最少使用 (LRU)		D
+least-squares approximation	最小二乘近似		D
+leaving a vertex	离开顶点		14
+LEFT	LEFT		2
+left child	左孩子		6
+left-child, right-sibling representation	左孩子、右兄弟表示		10
+left-leaning red-black binary search tree	左倾红黑二叉搜索树		13
+LEFT-ROTATE	LEFT-ROTATE		13
+left rotation	左旋		13
+left shift (n)	左移 (n)		D
+left subtree	左子树		4
+Legendre symbol	勒让德符号		D
+length	长度		1
+level	层		1
+lexicographically less than	字典序小于		D
+lexicographic sorting	字典序排序		D
+LFU (least frequently used)	LFU (最不经常使用)		D
+lg (binary logarithm)	lg（二进制对数）		D
+lg k (exponentiation of logarithms)	lg k（对数的幂）		D
+lg lg (composition of logarithms)	lg lg（对数的复合）		D
+LIFO	LIFO		10
+light edge	轻边		21
+linear constraint	线性约束		D
+linear dependence	线性相关		D
+linear equality	线性等式		D
+linear equations	线性方程组		25
+linear function	线性函数		2
+linear independence	线性无关		D
+linear inequality	线性不等式		22
+linear-inequality feasibility problem	线性不等式可行性问题		D
+linearity of expectation	期望的线性性		5
+linearity of summations	求和的线性性		D
+linear order	线性序		9
+linear permutation	线性置换		D
+linear probing	线性探查		11
+LINEAR-PROBING-HASH-DELETE	LINEAR-PROBING-HASH-DELETE		11
+linear programming	线性规划		22
+linear-programming relaxation	线性规划松弛		D
+linear regression	线性回归		D
+linear search	线性查找		2
+linear speedup	线性加速		D
+line search	线搜索		D
+LINK	LINK		2
+linked list	链表		5
+linking of trees in a disjoint-set forest	不相交集合森林中树的链接		D
+list	表		1
+LIST-DELETE	LIST-DELETE		10
+LIST-DELETE 0	LIST-DELETE′		10
+LIST-PREPEND	LIST-PREPEND		10
+LIST-SEARCH	LIST-SEARCH		10
+LIST-SEARCH 0	LIST-SEARCH′		10
+literal	字面量		D
+little-oh notation (o)	小 o 记号 (o)		D
+little-omega notation (!)	小 ω 记号 (ω)		D
+Lloyd’s procedure	Lloyd 过程		D
+ln (natural logarithm)	自然对数 (ln)		D
+load factor	装载因子		11
+load instruction	装入指令		D
+local minimizer	局部极小点		D
+local variable	局部变量		D
+logarithm function (log)	对数函数 (log)		D
+logical parallelism	逻辑并行性		D
+logical right shift (o)	逻辑右移		D
+logic gate	逻辑门		D
+longest common subsequence	最长公共子序列		14
+longest common substring	最长公共子串		25
+longest monotonically increasing subsequence	最长单调递增子序列		D
+longest palindrome subsequence	最长回文子序列		14
+LONGEST-PATH	LONGEST-PATH		D
+LONGEST-PATH-LENGTH	LONGEST-PATH-LENGTH		D
+longest repeated substring	最长重复子串		D
+longest simple cycle	最长简单回路		D
+longest simple path	最长简单路径		8
+lookahead algorithm	前瞻算法		D
+LOOKUP-CHAIN	LOOKUP-CHAIN		14
+loop, in pseudocode	伪代码中的循环		D
+loop invariant	循环不变式		2
+loss function	损失函数		D
+low endpoint of an interval	区间的低端点		D
+lower bounds	下界		3
+lower median	下中位数		9
+lower-triangular matrix	下三角矩阵		D
+lowest common ancestor	最低公共祖先		19
+low side of a partition	划分的低端		D
+LRU (least recently used)	LRU（最近最少使用）		D
+LU decomposition	LU 分解		25
+LU-DECOMPOSITION	LU-DECOMPOSITION		D
+LUP decomposition	LUP 分解		25
+LUP-DECOMPOSITION	LUP-DECOMPOSITION		D
+LUP-SOLVE	LUP-SOLVE		D
+machine learning	机器学习		1
+main memory	主存		1
+maintenance of a loop invariant	循环不变式的保持		D
+MAKE-RANKS	MAKE-RANKS		D
+MAKE-SET	MAKE-SET		19
+makespan	完工时间		D
+MAKE-TREE	MAKE-TREE		19
+Manhattan distance	曼哈顿距离		9
+MARKING	MARKING		11
+Markov’s inequality	马尔可夫不等式		C
+master method for solving a recurrence	求解递归式的主方法		D
+master recurrence	主递归式		4
+master theorem	主定理		2
+matched vertex	匹配顶点		25
+matching	匹配		2
+matrix	矩阵		4
+matrix-chain multiplication	矩阵链乘法		14
+MATRIX-CHAIN-MULTIPLY	MATRIX-CHAIN-MULTIPLY		14
+MATRIX-CHAIN-ORDER	MATRIX-CHAIN-ORDER		14
+matrix multiplication	矩阵乘法		4
+MATRIX-MULTIPLY	MATRIX-MULTIPLY		4
+MATRIX-MULTIPLY-RECURSIVE	MATRIX-MULTIPLY-RECURSIVE		4
+matrix-vector multiplication	矩阵-向量乘法		D
+MAX-CUT problem	最大割问题 (MAX-CUT)		D
+MAX-FLOW-BY-SCALING	MAX-FLOW-BY-SCALING		24
+max-heap	最大堆		6
+MAX-HEAP-DECREASE-KEY	MAX-HEAP-DECREASE-KEY		6
+MAX-HEAP-DELETE	MAX-HEAP-DELETE		6
+MAX-HEAP-EXTRACT-MAX	MAX-HEAP-EXTRACT-MAX		6
+MAX-HEAPIFY	MAX-HEAPIFY		6
+MAX-HEAP-MAXIMUM	MAX-HEAP-MAXIMUM		6
+max-heap property	最大堆性质		6
+maximal element	极大元		B
+maximal matching	极大匹配		25
+maximization linear program	最大化线性规划		D
+maximum	最大值		1
+maximum bipartite matching	最大二分匹配		24
+maximum flow	最大流		24
+maximum matching	最大匹配		24
+maximum spanning tree	最大生成树		D
+max-priority queue	最大优先队列		6
+MAYBE-MST-A	MAYBE-MST-A		21
+MAYBE-MST-B	MAYBE-MST-B		21
+MAYBE-MST-C	MAYBE-MST-C		21
+mean	均值		1
+mean weight of a cycle	回路的平均权重		22
+median	中位数		1
+median key, of a B-tree node	B 树结点的中位关键字		D
+median-of-3 method	三数取中法		7
+member of a set (2)	集合的成员 (∈)		D
+memoization	记忆化		14
+MEMOIZED-CUT-ROD	MEMOIZED-CUT-ROD		14
+MEMOIZED-CUT-ROD-AUX	MEMOIZED-CUT-ROD-AUX		14
+MEMOIZED-MATRIX-CHAIN	MEMOIZED-MATRIX-CHAIN		14
+memory hierarchy	存储层次		2
+MERGE	MERGE		1
+mergeable heap	可合并堆		10
+MERGE-LISTS	MERGE-LISTS		D
+merge sort	归并排序		1
+MERGE-SORT	MERGE-SORT		2
+merging	归并		2
+MILLER-RABIN	MILLER-RABIN		25
+Miller-Rabin primality test	Miller-Rabin 素性测试		D
+MIN-GAP	MIN-GAP		17
+min-heap	最小堆		6
+MIN-HEAPIFY	MIN-HEAPIFY		6
+min-heap property	最小堆性质		6
+minimization linear program	最小化线性规划		D
+minimizer of a function	函数的最小值点		D
+minimum	最小值		1
+minimum-cost circulation	最小费用环流		D
+minimum-cost spanning tree	最小费用生成树		D
+minimum cut	最小割		24
+minimum degree, of a B-tree	B 树的最小度数		D
+minimum mean-weight cycle	最小平均权重环		22
+minimum path cover	最小路径覆盖		24
+minimum spanning tree	最小生成树		1
+minimum-weight spanning tree	最小权重生成树		19
+min-priority queue	最小优先队列		6
+missing child	缺失孩子		B
+mod	mod（取模）		1
+modeling	建模		1
+modifying operation	修改操作		9
+modular arithmetic	模算术		3
+modular linear equations	模线性方程		25
+modulo	模		3
+Monge array	Monge 数组		4
+monotonically decreasing	单调递减		2
+monotonically increasing	单调递增		2
+Monty Hall problem	蒙提霍尔问题		C
+MOVE-TO-FRONT	MOVE-TO-FRONT		25
+MST-KRUSKAL	MST-KRUSKAL		21
+MST-PRIM	MST-PRIM		21
+MST-REDUCE	MST-REDUCE		21
+multicore computer	多核计算机		1
+multigraph	多重图		20
+multiple	倍数		1
+multiple sources and sinks	多源点和多汇点		24
+multiplication	乘法		2
+multiplication method	乘法散列法		11
+multiplicative weights	乘性权重		25
+multiply-shift method	乘法移位法		11
+MULTIPOP	MULTIPOP		16
+multiset	多重集		16
+mutually exclusive events	互斥事件		C
+National Resident Matching Program	全国住院医师匹配计划		25
+negative of a matrix	矩阵的负		D
+negative-weight cycle	负权环		22
+negative-weight edges	负权边		22
+neighbor	邻接顶点		13
+neighborhood	邻域		25
+nesting boxes	嵌套盒		22
+network	网络		1
+NIL	NIL		2
+node	结点		1
+no-path property	无路径性质		22
+NP (complexity class)	NP（复杂性类）		D
+NP-complete	NP 完全		1
+NP-completeness	NP 完全性		D
+NP-hard	NP 难		14
+n-set	n 元集		B
+n-tuple	n 元组		11
+null event	空事件		C
+null tree	空树		B
+null vector	零向量		D
+n-vector	n 维向量		22
+o-notation	小 o 记号		3
+object	对象		1
+objective function	目标函数		22
+objective value	目标值		25
+oblivious compare-exchange algorithm	盲目比较交换算法		8
+OFFLINE-MINIMUM	OFFLINE-MINIMUM		19
+one-pass method	一遍法		19
+one-to-one correspondence	一一对应		11
+one-to-one function	一一函数		B
+online algorithm	在线算法		15
+ONLINE-MAXIMUM	ONLINE-MAXIMUM		5
+open-address hash table	开放寻址散列表		11
+OpenMP	OpenMP		D
+optimal binary search tree	最优二叉搜索树		12
+OPTIMAL-BST	OPTIMAL-BST		14
+optimal solution	最优解		13
+optimal substructure	最优子结构		14
+optimization problem	最优化问题		13
+order	阶		1
+ordered pair	有序对		7
+ordered tree	有序树		B
+order statistics	顺序统计量		5
+order-statistic tree	顺序统计树		17
+or, in pseudocode	or（伪代码中）		D
+OS-KEY-RANK	OS-KEY-RANK		17
+OS-RANK	OS-RANK		17
+OS-SELECT	OS-SELECT		17
+outcome	结果		1
+out-degree	出度		20
+output	输出		1
+overlapping intervals	重叠区间		7
+overlapping subproblems	重叠子问题		14
+P (complexity class)	P（复杂性类）		D
+pair	对		1
+pairwise independence	两两独立		5
+palindrome	回文		14
+parallel algorithm	并行算法		D
+parallel computer	并行计算机		1
+parallelism	并行性		1
+parallel trace	并行轨迹		D
+parameter	参数		2
+parent	父结点		2
+parenthesis theorem	括号定理		20
+parenthesization of a matrix-chain product	矩阵链乘积的括号化		14
+Pareto optimality	帕累托最优性		25
+partial order	偏序		B
+PARTITION	PARTITION		2
+PARTITION 0	PARTITION 0		7
+PARTITION-AROUND	PARTITION-AROUND		9
+partition function	划分函数		14
+partitioning	划分		4
+partition of a set	集合的划分		B
+Pascal’s triangle	帕斯卡三角形		C
+path	路径		1
+path compression	路径压缩		19
+path cover	路径覆盖		24
+path-relaxation property	路径松弛性质		22
+pattern	模式		1
+pattern matching	模式匹配		D
+perfect hashing	完美散列		11
+perfect matching	完美匹配		25
+permutation	排列		1
+permutation matrix	置换矩阵		D
+PERMUTE-BY-CYCLE	PERMUTE-BY-CYCLE		5
+PERMUTE-WITH-ALL	PERMUTE-WITH-ALL		5
+persistent data structure	持久数据结构		16
+PERT chart	PERT 图		22
+pivot	主元		7
+planar graph	平面图		20
+pointer	指针		2
+polylogarithmically bounded	多重对数有界		3
+polynomial	多项式		1
+polynomial-growth condition	多项式增长条件		4
+polynomially bounded	多项式有界		3
+polynomial-time algorithm	多项式时间算法		13
+polynomial-time approximation scheme	多项式时间近似方案		D
+POP	POP		2
+positional tree	位置树		B
+postorder tree walk	后序遍历		12
+potential function	势函数		16
+potential method	势能法		16
+power	幂		1
+power series	幂级数		4
+power set	幂集		B
+predecessor	前驱		6
+predecessor matrix	前驱矩阵		23
+predecessor subgraph	前驱子图		20
+predecessor-subgraph property	前驱子图性质		22
+prediction	预测		25
+prefix	前缀		D
+Prim’s algorithm	普里姆算法		21
+primality testing	素性测试		D
+primal linear program	原始线性规划		D
+primary clustering	主聚集		11
+prime number	素数		1
+PRINT-ALL-PAIRS-SHORTEST-PATH	PRINT-ALL-PAIRS-SHORTEST-PATH		23
+PRINT-CUT-ROD-SOLUTION	PRINT-CUT-ROD-SOLUTION		14
+PRINT-LCS	PRINT-LCS		14
+PRINT-OPTIMAL-PARENS	PRINT-OPTIMAL-PARENS		14
+PRINT-PATH	PRINT-PATH		20
+PRINT-SET	PRINT-SET		19
+priority queue	优先队列		5
+probabilistic analysis	概率分析		2
+probabilistic counting	概率计数		5
+probability	概率		2
+probability axioms	概率公理		C
+probability density function	概率密度函数		C
+probability distribution	概率分布		5
+probability distribution function	概率分布函数		8
+probe sequence	探查序列		11
+probing	探查		11
+problem	问题		1
+procedure	过程		1
+professional wrestler	职业摔跤手		20
+programming	程序设计		1
+proper ancestor	真祖先		13
+proper descendant	真后代		20
+pseudocode	伪代码		2
+pseudoinverse	伪逆		D
+pseudoprime	伪素数		D
+pseudorandom-number generator	伪随机数生成器		5
+public-key cryptosystem	公钥密码系统		25
+PUSH	PUSH		7
+push-relabel algorithms	推送-重贴标签算法		24
+quadratic function	二次函数		2
+quantile	分位数		9
+query	查询		8
+queue	队列		5
+quicksort	快速排序		5
+QUICKSORT 0	QUICKSORT 0		7
+quotient	商		3
+Rabin-Karp algorithm	拉宾-卡普算法		D
+radix sort	基数排序		5
+RADIX-SORT	RADIX-SORT		8
+radix tree	基数树		12
+RAM	RAM		1
+RANDOM	RANDOM		2
+random-access machine	随机存取机		8
+random hashing	随机散列		11
+randomized algorithm	随机化算法		2
+RANDOMIZED-HIRE-ASSISTANT	RANDOMIZED-HIRE-ASSISTANT		5
+RANDOMIZED-PARTITION	RANDOMIZED-PARTITION		7
+RANDOMIZED-PARTITION 0	RANDOMIZED-PARTITION 0		7
+RANDOMIZED-QUICKSORT	RANDOMIZED-QUICKSORT		7
+randomized rounding	随机化舍入		D
+RANDOMIZED-SELECT	RANDOMIZED-SELECT		7
+randomly built binary search tree	随机建立的二叉搜索树		12
+RANDOMLY-PERMUTE	RANDOMLY-PERMUTE		5
+random-number generator	随机数生成器		5
+random oracle	随机预言机		11
+random permutation	随机置换		5
+RANDOM-SAMPLE	RANDOM-SAMPLE		5
+RANDOM-SEARCH	RANDOM-SEARCH		5
+random variable	随机变量		5
+range	范围		2
+rank	秩		3
+rate of growth	增长率		2
+RB-DELETE	RB-DELETE		13
+RB-DELETE-FIXUP	RB-DELETE-FIXUP		13
+RB-ENUMERATE	RB-ENUMERATE		13
+RB-TRANSPLANT	RB-TRANSPLANT		13
+record	记录		2
+rectangle	矩形		2
+RECTANGULAR-MATRIX-MULTIPLY	RECTANGULAR-MATRIX-MULTIPLY		14
+recurrence	递归式		2
+recursion	递归		2
+recursion tree	递归树		2
+RECURSIVE-ACTIVITY-SELECTOR	RECURSIVE-ACTIVITY-SELECTOR		15
+recursive case	递归情况		2
+RECURSIVE-MATRIX-CHAIN	RECURSIVE-MATRIX-CHAIN		14
+red-black properties	红黑性质		13
+red-black tree	红黑树		9
+REDUCE	REDUCE		1
+reducibility	可归约性		D
+reference	引用		2
+register	寄存器		5
+regret	遗憾		25
+regular graph	正则图		25
+regularity condition	正则性条件		4
+reindexing summations	重新索引求和		A
+rejection	拒绝		25
+relation	关系		1
+relatively prime	互质		11
+RELAX	松弛		4
+relaxation	松弛		22
+relaxed red-black tree	松弛红黑树		13
+release time	释放时间		15
+remainder	余数		2
+repeated squaring	重复平方		23
+RESET	重置		16
+residual capacity	残量容量		24
+residual edge	残量边		24
+residual network	残量网络		24
+residue	剩余		3
+reweighting	重赋权		23
+RIGHT	右		1
+right child	右孩子		6
+RIGHT-ROTATE	右旋		13
+right rotation	右旋转		13
+right shift (o)	右移		D
+right subtree	右子树		4
+rod cutting	钢条切割		14
+root	根		2
+rooted tree	有根树		9
+rotation	旋转		13
+rounding	舍入		4
+row-major order	行主序		10
+row rank	行秩		D
+row vector	行向量		D
+RSA public-key cryptosystem	RSA 公钥密码体制		25
+rule of product	乘法法则		C
+rule of sum	加法法则		C
+running time	运行时间		1
+sabermetrics	棒球统计学		14
+safe edge	安全边		21
+SAME-COMPONENT	同一分量		19
+sample space	样本空间		5
+SAT	SAT		1
+satellite data	卫星数据		2
+scalar	标量		4
+scaling	缩放		19
+scan	扫描		2
+scapegoat tree	替罪羊树		13
+schedule	调度		6
+scheduling	调度		1
+SCRAMBLE-SEARCH	乱序搜索		5
+seam carving	接缝裁剪		14
+SEARCH	搜索		1
+searching	查找		2
+search list	搜索表		10
+search tree	搜索树		8
+secondary storage	二级存储		18
+second-best minimum spanning tree	次优最小生成树		21
+SELECT	SELECT		1
+SELECT3	SELECT3		9
+selection	选择		2
+selection sort	选择排序		2
+self-loop	自环		19
+semiring	半环		23
+sentinel	哨兵		10
+series	级数		2
+set-covering problem	集合覆盖问题		25
+SHA-256	SHA-256		11
+Shell’s sort	希尔排序		2
+shift	移位		2
+short-circuiting operator	短路运算符		2
+SHORTEST-PATH	最短路径		1
+shortest paths	最短路径		1
+sibling	兄弟		10
+signature	签名		1
+simple cycle	简单回路		20
+simple path	简单路径		6
+SIMPLER-RANDOMIZED-SELECT	简化随机选择		9
+simplex	单纯形		22
+simplex algorithm	单纯形算法		22
+simulation	模拟		6
+single-pair shortest path	单对最短路径		D
+single-source shortest paths	单源最短路径		22
+singleton	单元素集合		7
+singly linked list	单链表		10
+singular matrix	奇异矩阵		D
+sink vertex	汇点		19
+size	大小		1
+skip list	跳跃表		13
+slackness	松弛性		D
+slot	槽		7
+SLOW-APSP	慢速 APSP		23
+smoothed analysis	平滑分析		D
+solution	解		1
+sorted linked list	有序链表		10
+sorting	排序		1
+source vertex	源点		19
+span	跨度		1
+spanning tree	生成树		1
+sparse graph	稀疏图		20
+spawning	派生		D
+speedup	加速比		D
+splay tree	伸展树		13
+spline	样条		D
+splitting	分裂		3
+splitting summations	拆分求和		A
+square matrix	方阵		D
+square of a directed graph	有向图的平方		20
+stability	稳定性		8
+stable-marriage problem	稳定婚姻问题		19
+stable matching	稳定匹配		25
+stable-roommates problem	稳定室友问题		25
+stack	栈		6
+standard deviation	标准差		C
+start time	开始时间		15
+static hashing	静态散列		11
+static set	静态集合		11
+Stirling’s approximation	斯特林近似		3
+STOOGE-SORT	傀儡排序		7
+strand	串		14
+Strassen’s algorithm	施特拉森算法		4
+streaks	连续段		5
+strict Fibonacci heap	严格斐波那契堆		6
+strictly increasing	严格递增		3
+string	字符串		5
+string matching	字符串匹配		D
+strongly connected component	强连通分量		20
+STRONGLY-CONNECTED-COMPONENTS	STRONGLY-CONNECTED-COMPONENTS		20
+subgraph	子图		20
+subgroup	子群		9
+subpath	子路径		14
+subproblem graph	子问题图		14
+subroutine	子程序		2
+subsequence	子序列		14
+SUBSET-SUM	SUBSET-SUM		D
+substitution method	代换法		4
+substring	子串		14
+subtree	子树		2
+successor	后继		6
+SUM-ARRAY	SUM-ARRAY		2
+summation	求和		2
+supersink	超汇点		24
+supersource	超源点		24
+surjection	满射		B
+symbol table	符号表		11
+symmetric difference	对称差		25
+symmetric matrix	对称矩阵		D
+symmetric relation	对称关系		D
+system of difference constraints	差分约束系统		22
+TABLE-DELETE	TABLE-DELETE		16
+tail	尾		1
+target	目标		14
+task-parallel scheduling	任务并行调度		D
+task scheduling	任务调度		D
+telescoping series	叠缩级数		A
+telescoping sum	叠缩和		A
+testing	测试		4
+text	文本		1
+thread	线程		D
+Threading Building Blocks	线程构建块		D
+threshold constant	阈值常数		4
+tight bounds	紧确界		3
+time	时间		1
+time domain	时域		1
+timestamp	时间戳		20
+to, in pseudocode	伪代码中的 to		D
+topological sort	拓扑排序		1
+TOPOLOGICAL-SORT	TOPOLOGICAL-SORT		20
+total order	全序		5
+total path length	总路径长度		12
+total preorder	全预序		B
+total relation	全关系		B
+tour	巡回		9
+trace	迹		3
+tractability	可处理性		D
+trailing pointer	尾随指针		12
+transitive closure	传递闭包		16
+TRANSITIVE-CLOSURE	TRANSITIVE-CLOSURE		23
+TRANSPLANT	TRANSPLANT		12
+transpose	转置		3
+traveling-salesperson problem	旅行商问题		1
+treap	树堆		13
+tree	树		1
+TREE-DELETE	TREE-DELETE		12
+tree edge	树边		20
+TREE-MAXIMUM	TREE-MAXIMUM		12
+TREE-MINIMUM	TREE-MINIMUM		12
+TREE-PREDECESSOR	TREE-PREDECESSOR		12
+TREE-SEARCH	TREE-SEARCH		12
+TREE-SUCCESSOR	TREE-SUCCESSOR		12
+tree walk	树遍历		12
+TRE-QUICKSORT	TRE-QUICKSORT		7
+triangle inequality	三角不等式		22
+triangular matrix	三角矩阵		D
+tridiagonal matrix	三对角矩阵		D
+tropical semiring	热带半环		23
+TSP	TSP		D
+tuple	元组		2
+two-pass method	两遍法		19
+uncle	叔结点		13
+undirected graph	无向图		19
+undirected version of a directed graph	有向图的无向版本		B
+uniform hash function	均匀散列函数		11
+uniform hashing	均匀散列		11
+uniform probability distribution	均匀概率分布		C
+uniform random permutation	均匀随机排列		5
+union	并集		10
+union by rank	按秩合并		19
+unit vector	单位向量		D
+universal family of hash functions	通用散列函数族		11
+universal hash function	通用散列函数		11
+universal hashing	通用散列		11
+universal sink	通用汇点		20
+universe	全集		3
+unmatched vertex	未匹配顶点		25
+unstable matching	不稳定匹配		25
+upper bound	上界		2
+upper-bound property	上界性质		22
+upper median	上中位数		9
+upper-triangular matrix	上三角矩阵		D
+valid shift	有效位移		D
+value	值		1
+Vandermonde matrix	范德蒙德矩阵		D
+van Emde Boas tree	van Emde Boas 树		D
+variable	变量		2
+variable-length code	变长编码		15
+variable-length input	变长输入		11
+variance	方差		5
+vector	向量		4

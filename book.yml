@@ -1,0 +1,46 @@
+book:
+  title: 算法导论
+  en_title: Introduction to Algorithms, Fourth Edition
+  edition: 第四版
+  authors: Thomas H. Cormen、Charles E. Leiserson、Ronald L. Rivest、Clifford Stein
+  publisher: MIT Press, 2022
+  site_url: https://juanniaoxx-books.github.io/CLRS-Chinese/
+  repo: https://github.com/juanniaoxx-books/CLRS-Chinese
+volumes:
+  - {"no": "第1卷", zh: "基础", en: "Foundations"}
+  - {"no": "第2卷", zh: "排序与顺序统计量", en: "Sorting and Order Statistics"}
+  - {"no": "第3卷", zh: "数据结构", en: "Data Structures"}
+  - {"no": "第4卷", zh: "高级设计与分析技术", en: "Advanced Design and Analysis Techniques"}
+  - {"no": "第5卷", zh: "高级数据结构", en: "Advanced Data Structures"}
+  - {"no": "第6卷", zh: "图算法", en: "Graph Algorithms"}
+  - {"no": "附录", zh: "数学基础", en: "Appendix: Mathematical Background"}
+chapters:
+  - {num: 1, src: c1.md, vol: 0, zh: "算法在计算中的作用", en: "The Role of Algorithms in Computing"}
+  - {num: 2, src: c2.md, vol: 0, zh: "入门", en: "Getting Started"}
+  - {num: 3, src: c3.md, vol: 0, zh: "运行时间的刻画", en: "Characterizing Running Times"}
+  - {num: 4, src: c4.md, vol: 0, zh: "分治", en: "Divide-and-Conquer"}
+  - {num: 5, src: c5.md, vol: 0, zh: "概率分析与随机化算法", en: "Probabilistic Analysis and Randomized Algorithms"}
+  - {num: 6, src: c6.md, vol: 1, zh: "堆排序", en: "Heapsort"}
+  - {num: 7, src: c7.md, vol: 1, zh: "快速排序", en: "Quicksort"}
+  - {num: 8, src: c8.md, vol: 1, zh: "线性时间排序", en: "Sorting in Linear Time"}
+  - {num: 9, src: c9.md, vol: 1, zh: "中位数与顺序统计量", en: "Medians and Order Statistics"}
+  - {num: 10, src: c10.md, vol: 2, zh: "基本数据结构", en: "Elementary Data Structures"}
+  - {num: 11, src: c11.md, vol: 2, zh: "散列表", en: "Hash Tables"}
+  - {num: 12, src: c12.md, vol: 2, zh: "二叉搜索树", en: "Binary Search Trees"}
+  - {num: 13, src: c13.md, vol: 2, zh: "红黑树", en: "Red-Black Trees"}
+  - {num: 14, src: c14.md, vol: 3, zh: "动态规划", en: "Dynamic Programming"}
+  - {num: 15, src: c15.md, vol: 3, zh: "贪心算法", en: "Greedy Algorithms"}
+  - {num: 16, src: c16.md, vol: 3, zh: "摊还分析", en: "Amortized Analysis"}
+  - {num: 17, src: c17.md, vol: 4, zh: "数据结构的扩张", en: "Augmenting Data Structures"}
+  - {num: 18, src: c18.md, vol: 4, zh: "B 树", en: "B-Trees"}
+  - {num: 19, src: c19.md, vol: 4, zh: "不相交集合的数据结构", en: "Data Structures for Disjoint Sets"}
+  - {num: 20, src: c20.md, vol: 5, zh: "基本图算法", en: "Elementary Graph Algorithms"}
+  - {num: 21, src: c21.md, vol: 5, zh: "最小生成树", en: "Minimum Spanning Trees"}
+  - {num: 22, src: c22.md, vol: 5, zh: "单源最短路径", en: "Single-Source Shortest Paths"}
+  - {num: 23, src: c23.md, vol: 5, zh: "全源最短路径", en: "All-Pairs Shortest Paths"}
+  - {num: 24, src: c24.md, vol: 5, zh: "最大流", en: "Maximum Flow"}
+  - {num: 25, src: c25.md, vol: 5, zh: "二分图中的匹配", en: "Matchings in Bipartite Graphs"}
+  - {num: "A", src: appA.md, vol: 6, zh: "求和", en: "Summations"}
+  - {num: "B", src: appB.md, vol: 6, zh: "集合等", en: "Sets, Etc."}
+  - {num: "C", src: appC.md, vol: 6, zh: "计数与概率", en: "Counting and Probability"}
+  - {num: "D", src: appD.md, vol: 6, zh: "矩阵", en: "Matrices"}

@@ -1,0 +1,11 @@
+.venv/
+site/
+work/
+docs/chapters/
+docs/images/
+docs/contents.md
+docs/glossary.md
+__pycache__/
+*.pyc
+.DS_Store
+算法导论.pdf

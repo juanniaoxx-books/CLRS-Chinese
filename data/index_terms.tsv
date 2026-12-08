@@ -1,0 +1,1428 @@
+en	zh	note	chapter
+AA-tree			13
+abelian group			D
+absent child			D
+absolutely convergent series			A
+absorption laws for sets			D
+abstract problem			D
+abuse of asymptotic notation			3
+acceptable pair of integers			D
+acceptance			D
+accepting state			D
+accounting method			16
+Ackermann’s function			D
+activity-selection problem			15
+acyclic graph			14
+add instruction			D
+addition			1
+additive group modulo n			D
+addressing, open			D
+ADD-SUBARRAY			D
+adjacency-list representation			20
+adjacency-matrix representation			20
+adjacency relation (!)			D
+adjacent vertices			15
+Advanced Encryption Standard (AES)			D
+adversary			7
+AES			4
+aggregate analysis			14
+Akra-Bazzi recurrence			4
+algorithm			1
+algorithm, continued			D
+algorithmic recurrence			4
+ALLOCATE-NODE			18
+all-pairs shortest paths			23
+alphabet			8
+alternating path			25
+amortized analysis			1
+amortized cost			13
+amortized progress			D
+analysis of algorithms			2
+ancestor			12
+AND function (^)			D
+AND gate			D
+and, in pseudocode			D
+antiparallel edges			24
+antisymmetric relation			D
+approximation			1
+approximation algorithm			1
+approximation error			D
+approximation ratio			D
+approximation scheme			D
+APPROX-MIN-WEIGHT-VC			D
+APPROX-SUBSET-SUM			D
+APPROX-TSP-TOUR			D
+APPROX-VERTEX-COVER			D
+arbitrage			22
+arc			1
+argument of a function			D
+arithmetic instructions			D
+arithmetic, modular			D
+arithmetic series			7
+arm in a disk drive			D
+array			1
+articulation point			20
+assignment			2
+assignment problem			19
+associative laws for sets			D
+associative operation			D
+asymptotically larger			3
+asymptotically nonnegative			3
+asymptotically positive			3
+asymptotically smaller			3
+asymptotically tight bound			3
+asymptotic lower bound			3
+asymptotic notation			3
+asymptotic running time			3
+asymptotic upper bound			3
+attribute			2
+augmented primal linear program			D
+augmenting data structures			17
+augmenting path			24
+authentication			11
+automaton			25
+auxiliary hash function			11
+average-case running time			2
+AVL tree			13
+back edge			20
+back substitution			D
+balanced search tree			9
+balls and bins			5
+base-a pseudoprime			D
+base case			2
+base, in DNA			D
+basis function			D
+Bayes’s theorem			C
+BELLMAN-FORD			22
+Bellman-Ford algorithm			22
+Bernoulli trial			5
+best-case running time			2
+BFS			20
+BIASED-RANDOM			5
+biconnected component			20
+big-oh notation (O)			D
+big-omega notation (Y)			D
+bijective function			B
+binary character code			15
+binary counter			16
+binary entropy function			D
+binary gcd algorithm			D
+binary heap			6
+binary logarithm (lg)			D
+binary relation			B
+binary search			2
+binary search tree			9
+binary-search-tree property			12
+binary tree			4
+binomial distribution			5
+binomial expansion			C
+binomial theorem			12
+bin packing			D
+bipartite graph			19
+bipartite matching			19
+birthday paradox			5
+bisection of a tree			D
+bitonic euclidean traveling-salesperson			14
+bitonic sequence			22
+bitonic tour			14
+bit operation			D
+bit-reversal permutation			D
+bit vector			11
+black-height			13
+black vertex			D
+block			1
+blocking pair			25
+block representation of matrices			D
+block structure in pseudocode			D
+body			1
+Boole’s inequality			5
+boolean combinational circuit			D
+boolean combinational element			D
+boolean connective			D
+boolean data type			D
+boolean formula			25
+boolean function			C
+boolean operators			2
+Bor˚ uvka’s algorithm			D
+bottleneck spanning tree			21
+bottleneck traveling-salesperson problem			D
+bottoming out			D
+bottom of a stack			D
+BOTTOM-UP-CUT-ROD			14
+bottom-up method, for dynamic programming			D
+bound			1
+bounding a summation			D
+box, nesting			D
+branch instructions			D
+bridge			20
+B-tree			9
+B-TREE-CREATE			18
+B-TREE-DELETE			18
+B-TREE-SEARCH			18
+B-TREE-SPLIT-CHILD			18
+B-TREE-SPLIT-ROOT			18
+BUBBLESORT			2
+bucket			5
+bucket sort			5
+BUCKET-SORT			8
+BUILD-MAX-HEAP			6
+BUILD-MAX-HEAP 0			6
+BUILD-MIN-HEAP			6
+Burrows-Wheeler transform (BWT)			D
+BWT (Burrows-Wheeler transform)			D
+by, in pseudocode			D
+cache			2
+cache block			11
+cache hit			15
+cache line			D
+cache miss			15
+cache obliviousness			D
+caching			15
+call			1
+cancellation lemma			D
+capacity			15
+capacity constraint			24
+cardinality of a set (j j)			D
+Carmichael number			D
+Cartesian sum			D
+Catalan numbers			14
+CBC-MAC			11
+c-competitive			D
+ceiling function (d e)			D
+ceiling instruction			D
+center of a cluster			D
+centralized scheduler			D
+centroid of a cluster			D
+certain event			C
+CHAINED-HASH-DELETE			11
+CHAINED-HASH-SEARCH			11
+chaining			3
+changing variables, to solve a recurrence			D
+character code			15
+character data type			D
+chess-playing program			D
+child			4
+Chinese remainder theorem			D
+chirp transform			D
+choose			1
+chord			17
+Cilk			D
+ciphertext			D
+circuit			1
+CIRCUIT-SAT			D
+circular, doubly linked list with a sentinel			10
+circular linked list			D
+class			2
+clause			2
+clean area			8
+climate change			D
+clique			D
+clique problem			D
+closed convex body			D
+closed interval (Œa; bc)			D
+closed semiring			23
+closest-point heuristic			D
+closure			16
+cluster			1
+clustering			1
+CNF (conjunctive normal form)			D
+coarsening leaves of recursion			D
+code			1
+codeword			15
+codomain			B
+cofactor			D
+coin changing			15
+collection of sets			B
+collision			11
+collision-resistant hash function			D
+coloring			13
+color, of a red-black-tree node			D
+column-major order			8
+column rank			D
+columnsort			8
+column vector			D
+combination			7
+combinational circuit			D
+combinational element			D
+combine step, in divide-and-conquer			D
+comment, in pseudocode (//)			D
+commodity			18
+common divisor			11
+common multiple			D
+common subexpression			D
+common subsequence			14
+commutative laws for sets			D
+commutative operation			D
+compact list			10
+COMPACT-LIST-SEARCH			D
+COMPACT-LIST-SEARCH 0			D
+COMPARE-EXCHANGE			8
+compare-exchange operation			8
+comparison sort			5
+compatible activities			15
+compatible matrices			D
+competitive analysis			D
+competitive ratio			13
+complement			5
+complementary slackness			D
+complete graph			25
+complete k-ary tree			B
+completeness of a language			D
+complete step			D
+completion time			15
+COMPLETION-TIME-SCHEDULE			D
+complexity class			D
+complexity measure			D
+complex numbers			4
+complex root of unity			D
+component			4
+component graph			20
+composite number			D
+composition			3
+compression			1
+compulsory miss			15
+computational depth			D
+computational problem			1
+computation dag			D
+COMPUTE-LCP			D
+COMPUTE-PREFIX-FUNCTION			D
+COMPUTE-SUFFIX-ARRAY			D
+COMPUTE-TRANSITION-FUNCTION			D
+concatenation			8
+concrete problem			D
+conditional branch instruction			D
+conditional independence			D
+conditional probability			5
+conjugate of the golden ratio ( y			D
+conjugate transpose			D
+conjunctive normal form			D
+connected component			19
+CONNECTED-COMPONENTS			19
+connected graph			21
+connective			D
+co-NP (complexity class)			D
+conquer step, in divide-and-conquer			D
+consistency			D
+constrained gradient descent			D
+constraint			1
+constraint graph			22
+contain, in a path			D
+continuous master theorem			4
+continuous uniform probability distribution			C
+contraction			16
+contraction algorithm			24
+control instructions			D
+convergence property			22
+convergent series			A
+converting binary to decimal			D
+convex body			D
+convex function			D
+convex set			24
+convolution (˝)			D
+convolution theorem			D
+copy instruction			D
+correctness of an algorithm			D
+counter			1
+counting			2
+counting sort			5
+COUNTING-SORT			8
+coupon collector’s problem			5
+cover			1
+credit			1
+critical edge			24
+critical path			22
+cross a cut			24
+cross edge			20
+cryptographic hash function			11
+cryptosystem			25
+cubic spline			D
+currency exchange			22
+cut			1
+CUT-ROD			14
+cycle of a graph			D
+cycle cover			25
+cyclic group			D
+dag			20
+DAG-SHORTEST-PATHS			22
+data-movement instructions			D
+data-parallel model			D
+data science			1
+data structure			1
+data structure, continued			D
+data type			2
+decision by an algorithm			D
+decision problem			1
+decision tree			8
+decision variable			D
+DECREASE-KEY			6
+decrementing			6
+decryption			D
+default vertex labeling			25
+degree			3
+degree-bound			D
+DELETE			6
+DELETE-LARGER-HALF			16
+deletion			10
+DeMorgan’s laws			B
+dense graph			21
+dense matrix			D
+density			1
+dependence			1
+depth			4
+depth-determination problem			19
+deque			10
+DEQUEUE			10
+derivative of a series			D
+descendant			13
+destination vertex			22
+det			1
+determinacy race			D
+determinant			D
+deterministic algorithm			5
+DETERMINISTIC-SEARCH			5
+DFS			20
+DFS-VISIT			20
+DFT			D
+diagonal matrix			D
+diameter			17
+dictionary			9
+difference			1
+difference constraints			22
+differentiation of a series			D
+digital signature			1
+digraph			B
+DIJKSTRA			6
+Dijkstra’s algorithm			6
+DIRECT-ADDRESS-DELETE			11
+direct addressing			11
+DIRECT-ADDRESS-SEARCH			11
+direct-address table			11
+directed acyclic graph (dag)			D
+directed equality subgraph			25
+directed graph			14
+directed version of an undirected graph			D
+dirty area			8
+discovered vertex			20
+discovery time			20
+discrete Fourier transform			1
+discrete logarithm			D
+discrete logarithm theorem			D
+discrete probability distribution			C
+discrete random variable			C
+disjoint-set data structure			19
+disjoint-set forest			16
+disjoint sets			10
+disjunctive normal form			D
+disk drive			18
+DISK-READ			18
+DISK-WRITE			18
+dissimilarity			D
+distance			1
+distributed memory			D
+distribution			3
+distributive laws for sets			D
+divergent series			D
+divide-and-conquer method			2
+divide instruction			D
+divides relation (j)			D
+divide step, in divide-and-conquer			D
+division method			11
+division theorem			D
+divisor			3
+DNA			1
+DNF (disjunctive normal form)			D
+does-not-divide relation (−)			D
+Dog River			D
+dolphins, allowing to vote			D
+domain			1
+double hashing			11
+doubly linked list			10
+downto, in pseudocode			D
+driving function			4
+duality			25
+dual linear program			D
+dummy key			14
+dynamic graph			16
+dynamic graph algorithm			D
+dynamic multiset			D
+dynamic order statistics			17
+dynamic-programming method			14
+dynamic-programming method, continued			D
+dynamic set			9
+dynamic table			16
+dynamic tree			16
+e (base of the natural logarithm)			D
+edge			1
+edge connectivity			16
+edge set			19
+edit distance			14
+Edmonds-Karp algorithm			24
+elementary event			C
+elementary insertion			16
+element of a set (2)			D
+ellipsoid algorithm			D
+elliptic-curve factorization method			D
+elseif, in pseudocode			D
+else, in pseudocode			D
+empty language (;)			D
+empty set (;)			D
+empty set laws			B
+empty stack			10
+empty string (")			D
+empty tree			12
+encoding of problem instances			D
+encryption			11
+endpoint of an interval			D
+ENQUEUE			10
+entering a vertex			D
+entropy function			C
+epoch			D
+equality			2
+equality constraint			22
+equality subgraph			25
+equations and asymptotic notation			D
+equivalence class			3
+equivalence, modular (D (mod n))			D
+equivalence relation			B
+error bound			D
+error, in pseudocode			D
+escape problem			24
+EUCLID			14
+Euclid’s algorithm			25
+euclidean norm (k k)			D
+Euler’s constant			D
+Euler’s phi function			D
+Euler’s theorem			D
+Euler tour			20
+evaluation of a polynomial			D
+event			2
+event-driven simulation			D
+EXACT-SUBSET-SUM			D
+example, in clustering			D
+exclusion and inclusion			D
+execute a subroutine			D
+expansion of a dynamic table			D
+expectation			5
+expected competitive ratio			D
+expected running time			2
+expected value			5
+explored edge			20
+exponential function			1
+exponential search tree			8
+exponentiation			2
+exponentiation instruction			D
+EXTENDED-BOTTOM-UP-CUT-ROD			14
+EXTENDED-EUCLID			D
+EXTEND-SHORTEST-PATHS			23
+external node			B
+external path length			8
+extracting the maximum key			D
+extracting the minimum key			D
+EXTRACT-MAX			6
+EXTRACT-MIN			6
+factor			1
+factorial function (Š)			D
+factorization			D
+failure, in a Bernoulli trial			D
+fair coin			5
+family of hash functions			11
+fan-out			D
+Farkas’s lemma			D
+FASTER-APSP			23
+fast Fourier transform (FFT)			25
+feasibility problem			22
+feasible linear program			D
+feasible region			D
+feasible solution			22
+feasible vertex labeling			25
+feature vector			D
+Fermat’s theorem			D
+FFT			1
+FFTW			D
+FIB			3
+Fibonacci heap			6
+Fibonacci numbers			3
+FIFO			10
+FIND-AUGMENTING-PATH			25
+FIND-DEPTH			19
+FIND-POM			17
+FIND-SET			16
+FIND-SPLIT-POINT			D
+FINITE-AUTOMATON-MATCHER			D
+fixed-length code			15
+flow			24
+flow conservation			24
+flow network			24
+FLOYD-WARSHALL			22
+FLOYD-WARSHALL 0			23
+Floyd-Warshall algorithm			23
+FORD-FULKERSON			24
+Ford-Fulkerson method			24
+FORD-FULKERSON-METHOD			24
+FORESEE			D
+forest			16
+for, in pseudocode			D
+fork-join parallelism			25
+fork-join scheduling			D
+formal power series			D
+forward edge			20
+forward substitution			D
+Fourier transform			1
+fractional knapsack problem			15
+fractional matching			25
+free tree			B
+frequency count			D
+frequency domain			1
+full binary tree			8
+full node			18
+full rank			D
+full walk of a tree			D
+fully parenthesized matrix-chain product			D
+fully polynomial-time approximation scheme			D
+function			1
+functional iteration			3
+fundamental theorem of linear programming			D
+furthest-in-future			15
+fusion tree			8
+fuzzy sorting			7
+Gabow’s scaling algorithm for single-source			22
+gadget			D
+GALE-SHAPLEY			25
+Gale-Shapley algorithm			25
+gap character			D
+gate			3
+Gaussian elimination			25
+gcd			D
+GCD recursion theorem			D
+general arithmetic series			A
+generating function			4
+generation of partitioned sets			D
+generator			5
+GENERIC-MST			21
+geometric distribution			9
+geometric series			4
+global cut			24
+global minimizer			D
+global variable			2
+gossiping			D
+gradient descent			25
+GRADIENT-DESCENT			D
+GRADIENT-DESCENT-CONSTRAINED			D
+gradient of a function			D
+GRAFT			19
+grain size in a parallel algorithm			D
+graph			1
+GRAPH-ISOMORPHISM			D
+Gray code			16
+gray vertex			20
+greatest common divisor (gcd)			D
+GREEDY-ACTIVITY-SELECTOR			15
+GREEDY-BIPARTITE-MATCHING			25
+greedy-choice property			15
+greedy method			15
+greedy scheduler			D
+GREEDY-SET-COVER			D
+grid			14
+group			3
+growth step			25
+guessing the solution, in the substitution			D
+Habanero-Java			D
+half-open interval (Œa; b/ or .a; bc)			D
+Hall’s theorem			25
+halting			D
+halting problem			D
+halving lemma			D
+HAM-CYCLE			D
+hamiltonian cycle			25
+hamiltonian graph			D
+hamiltonian path			D
+HAM-PATH			D
+handle			2
+handshaking lemma			B
+harmonic number			11
+harmonic series			5
+HASH-DELETE			11
+hash function			11
+hashing			5
+HASH-SEARCH			11
+hash table			6
+hash value			11
+hat-check problem			5
+head			2
+heap			5
+HEAP-DECREASE-KEY			6
+HEAP-EXTRACT-MIN			6
+HEAP-MINIMUM			6
+heap property			6
+heapsort			5
+HEDGE			D
+height			4
+height, continued			D
+height-balanced tree			D
+helpful partitioning			9
+Hermitian matrix			D
+Hessian matrix			D
+heuristic			4
+high endpoint of an interval			D
+high side of a partition			D
+HIRE-ASSISTANT			5
+hiring problem			5
+hit			1
+HOARE-PARTITION			7
+HOPCROFT-KARP			25
+Hopcroft-Karp algorithm			25
+HORNER			2
+Horner’s rule			2
+HUFFMAN			15
+Huffman code			15
+Human Genome Project			1
+HUNGARIAN			25
+Hungarian algorithm			25
+hybrid cryptosystem			D
+hyperedge			B
+hypergraph			B
+hypotheses			25
+ideal parallel computer			D
+idempotency laws			B
+identity			4
+identity matrix			D
+identity permutation			5
+if, in pseudocode			D
+image			1
+image compression			14
+incidence			20
+incidence matrix			20
+inclusion and exclusion			D
+incomplete step			D
+increasing a key, in a max-heap			D
+INCREMENT			2
+incremental design method			D
+incrementing			2
+in-degree			20
+indentation in pseudocode			2
+independence			5
+independent family of hash functions			D
+independent set			D
+independent uniform hash function			11
+independent uniform hashing			11
+independent uniform permutation hashing			11
+indexing into an array			2
+indicator random variable			5
+induced subgraph			D
+inequality, linear			D
+infeasible linear program			D
+infeasible solution			D
+inference			D
+initialization of a loop invariant			D
+injective function			B
+inner product			D
+inorder tree walk			12
+in-place permuting			D
+in-place sorting			D
+in play			9
+input			1
+input alphabet			D
+INSERT			1
+insertion			1
+insertion sort			1
+instance			1
+instructions of the RAM model			2
+integer data type			D
+integer linear programming			D
+integers (Z)			D
+integrality theorem			24
+integral, to approximate summations			D
+integration of a series			D
+interior-point methods			D
+intermediate vertex			14
+internal node			4
+internal path length			B
+interpolation by a cubic spline			D
+interpolation by a polynomial			D
+intersection			1
+interval			1
+interval graph			15
+interval tree			17
+interval trichotomy			17
+intractability			D
+invalid shift			D
+inventory planning			14
+inverse			8
+inversion			2
+inversion count			D
+inverter			D
+invertible matrix			D
+invocation tree			D
+isolated vertex			21
+isomorphic graphs			B
+iterated function			3
+iter function			19
+Java Fork-Join Framework			D
+Jensen’s inequality			C
+JOHNSON			4
+Johnson’s algorithm			23
+joining			18
+joint probability density function			C
+Josephus permutation			17
+Karmarkar’s algorithm			D
+Karp’s minimum mean-weight cycle algorithm			22
+k-ary tree			B
+k-clustering			D
+k-CNF			D
+k-coloring			B
+k-combination			C
+k-conjunctive normal form			D
+Keeling curve			D
+key			1
+keywords, in pseudocode			D
+k-means problem			D
+KMP algorithm			D
+KMP-MATCHER			D
+knapsack problem			15
+k-neighbor tree			13
+knot, of a spline			D
+Knuth-Morris-Pratt algorithm			25
+k-permutation			5
+Kraft inequality			B
+Kruskal’s algorithm			21
+k-sorted			8
+k-string			5
+k-subset			B
+k-substring			C
+kth power			D
+label			8
+Lagrange’s formula			D
+Lagrange’s theorem			D
+Lam´ e’s theorem			D
+language			1
+lasers, sharks with			D
+latency			11
+LCA			19
+lcm (least common multiple)			D
+LCP			D
+LCS			14
+LCS-LENGTH			14
+leading submatrix			D
+leaf			2
+least common multiple			D
+least frequently used (LFU)			D
+least recently used (LRU)			D
+least-squares approximation			D
+leaving a vertex			14
+LEFT			2
+left child			6
+left-child, right-sibling representation			10
+left-leaning red-black binary search tree			13
+LEFT-ROTATE			13
+left rotation			13
+left shift (n)			D
+left subtree			4
+Legendre symbol			D
+length			1
+level			1
+lexicographically less than			D
+lexicographic sorting			D
+LFU (least frequently used)			D
+lg (binary logarithm)			D
+lg k (exponentiation of logarithms)			D
+lg lg (composition of logarithms)			D
+LIFO			10
+light edge			21
+linear constraint			D
+linear dependence			D
+linear equality			D
+linear equations			25
+linear function			2
+linear independence			D
+linear inequality			22
+linear-inequality feasibility problem			D
+linearity of expectation			5
+linearity of summations			D
+linear order			9
+linear permutation			D
+linear probing			11
+LINEAR-PROBING-HASH-DELETE			11
+linear programming			22
+linear-programming relaxation			D
+linear regression			D
+linear search			2
+linear speedup			D
+line search			D
+LINK			2
+linked list			5
+linking of trees in a disjoint-set forest			D
+list			1
+LIST-DELETE			10
+LIST-DELETE 0			10
+LIST-PREPEND			10
+LIST-SEARCH			10
+LIST-SEARCH 0			10
+literal			D
+little-oh notation (o)			D
+little-omega notation (!)			D
+Lloyd’s procedure			D
+ln (natural logarithm)			D
+load factor			11
+load instruction			D
+local minimizer			D
+local variable			D
+logarithm function (log)			D
+logical parallelism			D
+logical right shift (o)			D
+logic gate			D
+longest common subsequence			14
+longest common substring			25
+longest monotonically increasing subsequence			D
+longest palindrome subsequence			14
+LONGEST-PATH			D
+LONGEST-PATH-LENGTH			D
+longest repeated substring			D
+longest simple cycle			D
+longest simple path			8
+lookahead algorithm			D
+LOOKUP-CHAIN			14
+loop, in pseudocode			D
+loop invariant			2
+loss function			D
+low endpoint of an interval			D
+lower bounds			3
+lower median			9
+lower-triangular matrix			D
+lowest common ancestor			19
+low side of a partition			D
+LRU (least recently used)			D
+LU decomposition			25
+LU-DECOMPOSITION			D
+LUP decomposition			25
+LUP-DECOMPOSITION			D
+LUP-SOLVE			D
+machine learning			1
+main memory			1
+maintenance of a loop invariant			D
+MAKE-RANKS			D
+MAKE-SET			19
+makespan			D
+MAKE-TREE			19
+Manhattan distance			9
+MARKING			11
+Markov’s inequality			C
+master method for solving a recurrence			D
+master recurrence			4
+master theorem			2
+matched vertex			25
+matching			2
+matrix			4
+matrix-chain multiplication			14
+MATRIX-CHAIN-MULTIPLY			14
+MATRIX-CHAIN-ORDER			14
+matrix multiplication			4
+MATRIX-MULTIPLY			4
+MATRIX-MULTIPLY-RECURSIVE			4
+matrix-vector multiplication			D
+MAX-CUT problem			D
+MAX-FLOW-BY-SCALING			24
+max-heap			6
+MAX-HEAP-DECREASE-KEY			6
+MAX-HEAP-DELETE			6
+MAX-HEAP-EXTRACT-MAX			6
+MAX-HEAPIFY			6
+MAX-HEAP-MAXIMUM			6
+max-heap property			6
+maximal element			B
+maximal matching			25
+maximization linear program			D
+maximum			1
+maximum bipartite matching			24
+maximum flow			24
+maximum matching			24
+maximum spanning tree			D
+max-priority queue			6
+MAYBE-MST-A			21
+MAYBE-MST-B			21
+MAYBE-MST-C			21
+mean			1
+mean weight of a cycle			22
+median			1
+median key, of a B-tree node			D
+median-of-3 method			7
+member of a set (2)			D
+memoization			14
+MEMOIZED-CUT-ROD			14
+MEMOIZED-CUT-ROD-AUX			14
+MEMOIZED-MATRIX-CHAIN			14
+memory hierarchy			2
+MERGE			1
+mergeable heap			10
+MERGE-LISTS			D
+merge sort			1
+MERGE-SORT			2
+merging			2
+MILLER-RABIN			25
+Miller-Rabin primality test			D
+MIN-GAP			17
+min-heap			6
+MIN-HEAPIFY			6
+min-heap property			6
+minimization linear program			D
+minimizer of a function			D
+minimum			1
+minimum-cost circulation			D
+minimum-cost spanning tree			D
+minimum cut			24
+minimum degree, of a B-tree			D
+minimum mean-weight cycle			22
+minimum path cover			24
+minimum spanning tree			1
+minimum-weight spanning tree			19
+min-priority queue			6
+missing child			B
+mod			1
+modeling			1
+modifying operation			9
+modular arithmetic			3
+modular linear equations			25
+modulo			3
+Monge array			4
+monotonically decreasing			2
+monotonically increasing			2
+Monty Hall problem			C
+MOVE-TO-FRONT			25
+MST-KRUSKAL			21
+MST-PRIM			21
+MST-REDUCE			21
+multicore computer			1
+multigraph			20
+multiple			1
+multiple sources and sinks			24
+multiplication			2
+multiplication method			11
+multiplicative weights			25
+multiply-shift method			11
+MULTIPOP			16
+multiset			16
+mutually exclusive events			C
+National Resident Matching Program			25
+negative of a matrix			D
+negative-weight cycle			22
+negative-weight edges			22
+neighbor			13
+neighborhood			25
+nesting boxes			22
+network			1
+NIL			2
+node			1
+no-path property			22
+NP (complexity class)			D
+NP-complete			1
+NP-completeness			D
+NP-hard			14
+n-set			B
+n-tuple			11
+null event			C
+null tree			B
+null vector			D
+n-vector			22
+o-notation			3
+object			1
+objective function			22
+objective value			25
+oblivious compare-exchange algorithm			8
+OFFLINE-MINIMUM			19
+one-pass method			19
+one-to-one correspondence			11
+one-to-one function			B
+online algorithm			15
+ONLINE-MAXIMUM			5
+open-address hash table			11
+OpenMP			D
+optimal binary search tree			12
+OPTIMAL-BST			14
+optimal solution			13
+optimal substructure			14
+optimization problem			13
+order			1
+ordered pair			7
+ordered tree			B
+order statistics			5
+order-statistic tree			17
+or, in pseudocode			D
+OS-KEY-RANK			17
+OS-RANK			17
+OS-SELECT			17
+outcome			1
+out-degree			20
+output			1
+overlapping intervals			7
+overlapping subproblems			14
+P (complexity class)			D
+pair			1
+pairwise independence			5
+palindrome			14
+parallel algorithm			D
+parallel computer			1
+parallelism			1
+parallel trace			D
+parameter			2
+parent			2
+parenthesis theorem			20
+parenthesization of a matrix-chain product			14
+Pareto optimality			25
+partial order			B
+PARTITION			2
+PARTITION 0			7
+PARTITION-AROUND			9
+partition function			14
+partitioning			4
+partition of a set			B
+Pascal’s triangle			C
+path			1
+path compression			19
+path cover			24
+path-relaxation property			22
+pattern			1
+pattern matching			D
+perfect hashing			11
+perfect matching			25
+permutation			1
+permutation matrix			D
+PERMUTE-BY-CYCLE			5
+PERMUTE-WITH-ALL			5
+persistent data structure			16
+PERT chart			22
+pivot			7
+planar graph			20
+pointer			2
+polylogarithmically bounded			3
+polynomial			1
+polynomial-growth condition			4
+polynomially bounded			3
+polynomial-time algorithm			13
+polynomial-time approximation scheme			D
+POP			2
+positional tree			B
+postorder tree walk			12
+potential function			16
+potential method			16
+power			1
+power series			4
+power set			B
+predecessor			6
+predecessor matrix			23
+predecessor subgraph			20
+predecessor-subgraph property			22
+prediction			25
+prefix			D
+Prim’s algorithm			21
+primality testing			D
+primal linear program			D
+primary clustering			11
+prime number			1
+PRINT-ALL-PAIRS-SHORTEST-PATH			23
+PRINT-CUT-ROD-SOLUTION			14
+PRINT-LCS			14
+PRINT-OPTIMAL-PARENS			14
+PRINT-PATH			20
+PRINT-SET			19
+priority queue			5
+probabilistic analysis			2
+probabilistic counting			5
+probability			2
+probability axioms			C
+probability density function			C
+probability distribution			5
+probability distribution function			8
+probe sequence			11
+probing			11
+problem			1
+procedure			1
+professional wrestler			20
+programming			1
+proper ancestor			13
+proper descendant			20
+pseudocode			2
+pseudoinverse			D
+pseudoprime			D
+pseudorandom-number generator			5
+public-key cryptosystem			25
+PUSH			7
+push-relabel algorithms			24
+quadratic function			2
+quantile			9
+query			8
+queue			5
+quicksort			5
+QUICKSORT 0			7
+quotient			3
+Rabin-Karp algorithm			D
+radix sort			5
+RADIX-SORT			8
+radix tree			12
+RAM			1
+RANDOM			2
+random-access machine			8
+random hashing			11
+randomized algorithm			2
+RANDOMIZED-HIRE-ASSISTANT			5
+RANDOMIZED-PARTITION			7
+RANDOMIZED-PARTITION 0			7
+RANDOMIZED-QUICKSORT			7
+randomized rounding			D
+RANDOMIZED-SELECT			7
+randomly built binary search tree			12
+RANDOMLY-PERMUTE			5
+random-number generator			5
+random oracle			11
+random permutation			5
+RANDOM-SAMPLE			5
+RANDOM-SEARCH			5
+random variable			5
+range			2
+rank			3
+rate of growth			2
+RB-DELETE			13
+RB-DELETE-FIXUP			13
+RB-ENUMERATE			13
+RB-TRANSPLANT			13
+record			2
+rectangle			2
+RECTANGULAR-MATRIX-MULTIPLY			14
+recurrence			2
+recursion			2
+recursion tree			2
+RECURSIVE-ACTIVITY-SELECTOR			15
+recursive case			2
+RECURSIVE-MATRIX-CHAIN			14
+red-black properties			13
+red-black tree			9
+REDUCE			1
+reducibility			D
+reference			2
+register			5
+regret			25
+regular graph			25
+regularity condition			4
+reindexing summations			A
+rejection			25
+relation			1
+relatively prime			11
+RELAX			4
+relaxation			22
+relaxed red-black tree			13
+release time			15
+remainder			2
+repeated squaring			23
+RESET			16
+residual capacity			24
+residual edge			24
+residual network			24
+residue			3
+reweighting			23
+RIGHT			1
+right child			6
+RIGHT-ROTATE			13
+right rotation			13
+right shift (o)			D
+right subtree			4
+rod cutting			14
+root			2
+rooted tree			9
+rotation			13
+rounding			4
+row-major order			10
+row rank			D
+row vector			D
+RSA public-key cryptosystem			25
+rule of product			C
+rule of sum			C
+running time			1
+sabermetrics			14
+safe edge			21
+SAME-COMPONENT			19
+sample space			5
+SAT			1
+satellite data			2
+scalar			4
+scaling			19
+scan			2
+scapegoat tree			13
+schedule			6
+scheduling			1
+SCRAMBLE-SEARCH			5
+seam carving			14
+SEARCH			1
+searching			2
+search list			10
+search tree			8
+secondary storage			18
+second-best minimum spanning tree			21
+SELECT			1
+SELECT3			9
+selection			2
+selection sort			2
+self-loop			19
+semiring			23
+sentinel			10
+series			2
+set-covering problem			25
+SHA-256			11
+Shell’s sort			2
+shift			2
+short-circuiting operator			2
+SHORTEST-PATH			1
+shortest paths			1
+sibling			10
+signature			1
+simple cycle			20
+simple path			6
+SIMPLER-RANDOMIZED-SELECT			9
+simplex			22
+simplex algorithm			22
+simulation			6
+single-pair shortest path			D
+single-source shortest paths			22
+singleton			7
+singly linked list			10
+singular matrix			D
+sink vertex			19
+size			1
+skip list			13
+slackness			D
+slot			7
+SLOW-APSP			23
+smoothed analysis			D
+solution			1
+sorted linked list			10
+sorting			1
+source vertex			19
+span			1
+spanning tree			1
+sparse graph			20
+spawning			D
+speedup			D
+splay tree			13
+spline			D
+splitting			3
+splitting summations			A
+square matrix			D
+square of a directed graph			20
+stability			8
+stable-marriage problem			19
+stable matching			25
+stable-roommates problem			25
+stack			6
+standard deviation			C
+start time			15
+static hashing			11
+static set			11
+Stirling’s approximation			3
+STOOGE-SORT			7
+strand			14
+Strassen’s algorithm			4
+streaks			5
+strict Fibonacci heap			6
+strictly increasing			3
+string			5
+string matching			D
+strongly connected component			20
+STRONGLY-CONNECTED-COMPONENTS			20
+subgraph			20
+subgroup			9
+subpath			14
+subproblem graph			14
+subroutine			2
+subsequence			14
+SUBSET-SUM			D
+substitution method			4
+substring			14
+subtree			2
+successor			6
+SUM-ARRAY			2
+summation			2
+supersink			24
+supersource			24
+surjection			B
+symbol table			11
+symmetric difference			25
+symmetric matrix			D
+symmetric relation			D
+system of difference constraints			22
+TABLE-DELETE			16
+tail			1
+target			14
+task-parallel scheduling			D
+task scheduling			D
+telescoping series			A
+telescoping sum			A
+testing			4
+text			1
+thread			D
+Threading Building Blocks			D
+threshold constant			4
+tight bounds			3
+time			1
+time domain			1
+timestamp			20
+to, in pseudocode			D
+topological sort			1
+TOPOLOGICAL-SORT			20
+total order			5
+total path length			12
+total preorder			B
+total relation			B
+tour			9
+trace			3
+tractability			D
+trailing pointer			12
+transitive closure			16
+TRANSITIVE-CLOSURE			23
+TRANSPLANT			12
+transpose			3
+traveling-salesperson problem			1
+treap			13
+tree			1
+TREE-DELETE			12
+tree edge			20
+TREE-MAXIMUM			12
+TREE-MINIMUM			12
+TREE-PREDECESSOR			12
+TREE-SEARCH			12
+TREE-SUCCESSOR			12
+tree walk			12
+TRE-QUICKSORT			7
+triangle inequality			22
+triangular matrix			D
+tridiagonal matrix			D
+tropical semiring			23
+TSP			D
+tuple			2
+two-pass method			19
+uncle			13
+undirected graph			19
+undirected version of a directed graph			B
+uniform hash function			11
+uniform hashing			11
+uniform probability distribution			C
+uniform random permutation			5
+union			10
+union by rank			19
+unit vector			D
+universal family of hash functions			11
+universal hash function			11
+universal hashing			11
+universal sink			20
+universe			3
+unmatched vertex			25
+unstable matching			25
+upper bound			2
+upper-bound property			22
+upper median			9
+upper-triangular matrix			D
+valid shift			D
+value			1
+Vandermonde matrix			D
+van Emde Boas tree			D
+variable			2
+variable-length code			15
+variable-length input			11
+variance			5
+vector			4

@@ -1,0 +1,164 @@
+# ---------------------------------------------------------------------------
+# 算法导论 · 中文译注 —— MkDocs + Material
+# 章节页、目录、术语表由 scripts/build_site.py 生成；nav 会自动写入标记区间
+# ---------------------------------------------------------------------------
+site_name: 算法导论
+site_url: https://juanniaoxx-books.github.io/CLRS-Chinese/
+site_description: 《算法导论》第四版中文译注 · 基础、排序、数据结构、图算法与数学基础
+site_author: Thomas H. Cormen、Charles E. Leiserson、Ronald L. Rivest、Clifford Stein
+copyright: 译文仅供学习交流 · 原书版权归原作者与出版方所有
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  font: false
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+hooks:
+  - hooks.py
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\-\.，。；：、！？（）《》]+'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      title: 本页目录
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      pygments_lang_class: true
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+
+not_in_nav: |
+  /index.md
+  /contents.md
+
+# NAV:START
+nav:
+  - 第1卷　基础:
+      - 第 1 章　算法在计算中的作用: chapters/ch01.md
+      - 第 2 章　入门: chapters/ch02.md
+      - 第 3 章　运行时间的刻画: chapters/ch03.md
+      - 第 4 章　分治: chapters/ch04.md
+      - 第 5 章　概率分析与随机化算法: chapters/ch05.md
+  - 第2卷　排序与顺序统计量:
+      - 第 6 章　堆排序: chapters/ch06.md
+      - 第 7 章　快速排序: chapters/ch07.md
+      - 第 8 章　线性时间排序: chapters/ch08.md
+      - 第 9 章　中位数与顺序统计量: chapters/ch09.md
+  - 第3卷　数据结构:
+      - 第 10 章　基本数据结构: chapters/ch10.md
+      - 第 11 章　散列表: chapters/ch11.md
+      - 第 12 章　二叉搜索树: chapters/ch12.md
+      - 第 13 章　红黑树: chapters/ch13.md
+  - 第4卷　高级设计与分析技术:
+      - 第 14 章　动态规划: chapters/ch14.md
+      - 第 15 章　贪心算法: chapters/ch15.md
+      - 第 16 章　摊还分析: chapters/ch16.md
+  - 第5卷　高级数据结构:
+      - 第 17 章　数据结构的扩张: chapters/ch17.md
+      - 第 18 章　B 树: chapters/ch18.md
+      - 第 19 章　不相交集合的数据结构: chapters/ch19.md
+  - 第6卷　图算法:
+      - 第 20 章　基本图算法: chapters/ch20.md
+      - 第 21 章　最小生成树: chapters/ch21.md
+      - 第 22 章　单源最短路径: chapters/ch22.md
+      - 第 23 章　全源最短路径: chapters/ch23.md
+      - 第 24 章　最大流: chapters/ch24.md
+      - 第 25 章　二分图中的匹配: chapters/ch25.md
+  - 附录　数学基础:
+      - 附录 A　求和: chapters/appA.md
+      - 附录 B　集合等: chapters/appB.md
+      - 附录 C　计数与概率: chapters/appC.md
+      - 附录 D　矩阵: chapters/appD.md
+      - 术语表: glossary.md
+      - 关于本书: about.md
+# NAV:END
+
+extra:
+  generator: false
+  homepage: .
+  repo: https://github.com/juanniaoxx-books/CLRS-Chinese
+  # BOOKNAV:START
+  booknav:
+    - text: 首页
+      link: .
+    - text: 目录
+      link: contents/
+    - text: 卷
+      children:
+        - text: 第1卷　基础
+          link: chapters/ch01/
+        - text: 第2卷　排序与顺序统计量
+          link: chapters/ch06/
+        - text: 第3卷　数据结构
+          link: chapters/ch10/
+        - text: 第4卷　高级设计与分析技术
+          link: chapters/ch14/
+        - text: 第5卷　高级数据结构
+          link: chapters/ch17/
+        - text: 第6卷　图算法
+          link: chapters/ch20/
+    - text: 附录
+      children:
+        - text: 附录 A　求和
+          link: chapters/appA/
+        - text: 附录 B　集合等
+          link: chapters/appB/
+        - text: 附录 C　计数与概率
+          link: chapters/appC/
+        - text: 附录 D　矩阵
+          link: chapters/appD/
+        - text: 术语表
+          link: glossary/
+        - text: 关于本书
+          link: about/
+# BOOKNAV:END
+
+extra_css:
+  - assets/css/book.css
+
+extra_javascript:
+  - assets/js/book.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
