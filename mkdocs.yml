@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -93,7 +94,15 @@ nav:
       - 第 12 章　二叉搜索树: chapters/ch12.md
       - 第 13 章　红黑树: chapters/ch13.md
   - 第4卷　高级设计与分析技术:
-      - 第 14 章　动态规划: chapters/ch14.md
+      - 第 14 章　动态规划:
+          - "章首与导读": chapters/ch14/index.md
+          - "14.1 钢条切割": chapters/ch14/141-钢条切割.md
+          - "14.2 矩阵链乘法": chapters/ch14/142-矩阵链乘法.md
+          - "14.3 动态规划原理": chapters/ch14/143-动态规划原理.md
+          - "14.4 最长公共子序列": chapters/ch14/144-最长公共子序列.md
+          - "14.5 最优二叉搜索树": chapters/ch14/145-最优二叉搜索树.md
+          - "问题": chapters/ch14/问题.md
+          - "章注记": chapters/ch14/章注记.md
       - 第 15 章　贪心算法: chapters/ch15.md
       - 第 16 章　摊还分析: chapters/ch16.md
   - 第5卷　高级数据结构:
@@ -161,4 +170,5 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
